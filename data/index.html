@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twin-prime certificates · Xiangrui Wang</title>
+  <meta name="description" content="Look up a prime from 5 to 1,000,000 and check the finite twin-prime lower bound between consecutive prime squares in Xiangrui Wang’s Paper F.">
+  <link rel="canonical" href="https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/data/">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Twin-prime certificates · Xiangrui Wang">
+  <meta property="og:url" content="https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/data/">
+  <meta property="og:description" content="Check the lower bound on twin-prime pairs between consecutive prime squares for 78,496 prime starts in Paper F.">
+  <link rel="stylesheet" href="style.css">
+  <script src="lookup.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lookup</a>
+  <header>
+    <div class="wrap line">
+      <a class="brand" href="../"><img src="../mark.svg" width="35" height="35" alt=""> <span>Xiangrui Wang</span></a>
+      <nav aria-label="Site"><a href="../">Home</a><a href="../papers/sifted-pairs/">Paper F</a><a href="../zh/" lang="zh-Hans" class="swap">中文</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="intro">
+      <div class="eyebrow">Paper F &nbsp; / &nbsp; Section 6 &nbsp; / &nbsp; v1.1</div>
+      <h1>Twin-prime certificates</h1>
+      <p>Choose a prime <i>p</i> to see how many twin-prime pairs the data guarantee between <i>p</i>² and the square of the next prime <i>P</i>.</p>
+      <p class="zh" lang="zh-Hans">输入 5 至 1,000,000 之间的素数 <i>p</i>，查看相邻素数平方之间的孪生素数对数下界。结果仅覆盖表中 78,496 个区间，普遍情形仍未解决。</p>
+    </div>
+    <noscript>Enable JavaScript to look up rows, or use the <a href="#sources">source files</a>.</noscript>
+    <section class="lookup" aria-label="Find a prime">
+      <form id="find">
+        <label for="prime">Starting prime <i>p</i></label>
+        <div class="input-row"><input type="text" autocomplete="off" inputmode="numeric" id="prime" name="p" value="29" aria-describedby="message" required><button class="go" type="submit">Look up</button></div>
+      </form>
+      <div class="stepper" role="group" aria-label="Adjacent rows"><button type="button" id="prev" disabled>← Previous</button><button type="button" id="next" disabled>Next →</button></div>
+    </section>
+    <p class="hint" id="message" role="status" aria-live="polite"></p>
+    <section id="result" aria-labelledby="result-heading" hidden>
+      <div class="result-top">
+        <h2 id="result-heading"></h2>
+        <span class="small" id="position"></span>
+      </div>
+      <div class="summary">
+        <div><span class="eyebrow">Certified lower bound</span><div class="bound"><strong id="bound"></strong> <span id="units"></span></div><div id="interval"></div></div>
+        <div class="equation">
+          <div class="formula"><i>Z</i> − <i>F</i> − <i>B</i> + <i>f</i> + <i>g</i></div>
+          <div class="formula" id="numbers"></div>
+          <div class="small">This is a minimum guaranteed by the certificate. The exact count can be higher.</div>
+        </div>
+      </div>
+      <div class="counts">
+        <div>
+          <h3>Cells and cutoffs</h3>
+          <dl><dt>Complete cells <i>L</i></dt><dd id="cells"></dd>
+          <dt>Cells surviving through <i>t</i> &nbsp;·&nbsp; <i>Z</i></dt><dd id="survive"></dd>
+          <dt>Initial cutoff <i>t</i></dt><dd id="initial"></dd><dt>Second cutoff <i>y</i></dt><dd id="second"></dd></dl>
+        </div>
+        <div>
+          <h3>Endpoint counts</h3>
+          <table>
+            <caption class="sr">Sums of left and right endpoints by least prime factor</caption>
+            <thead><tr><th scope="col">Least factor</th><th scope="col">Left</th><th scope="col">Right</th><th scope="col">Total</th></tr></thead>
+            <tbody id="endpoint-data"></tbody>
+          </table>
+          <p class="small">Both endpoints can contribute to the totals. Witnesses correct for double counting.</p>
+        </div>
+      </div>
+      <div class="detail">
+        <h3>Product witnesses</h3>
+        <p id="witness-note"></p>
+        <div id="witness-table" class="scroll"></div>
+      </div>
+      <details>
+        <summary>Check the four inequalities for this interval</summary>
+        <p class="small">Each calculation uses the archived counts and the listed witnesses. The page checks the arithmetic without enumerating the cells again.</p>
+        <div class="checks" id="checks"></div>
+        <p class="small" id="pass"></p>
+      </details>
+    </section>
+    <section class="reading">
+      <h2>How to read a row</h2>
+      <p>The interval has <i>L</i> = (<i>P</i>² − <i>p</i>²)/6 − 1 complete cells. Cell <i>j</i> has endpoints <i>m</i> − 1 and <i>m</i> + 1, where <i>m</i> = <i>p</i>² + 5 + 6<i>j</i> and 0 ≤ <i>j</i> &lt; <i>L</i>.</p>
+      <p>The cutoffs satisfy <i>t</i>³ &lt; <i>P</i>² ≤ (<i>t</i> + 1)³ and <i>y</i>⁵ ≤ <i>p</i>⁴ &lt; (<i>y</i> + 1)⁵. The count <i>Z</i> includes cells in which both endpoints avoid all prime factors up to <i>t</i>. Among those cells, <i>F</i> counts endpoints with least prime factor in (<i>t</i>, <i>y</i>] and <i>B</i> counts those in (<i>y</i>, <i>p</i>].</p>
+      <p>A witness factors both endpoints of a cell into primes as <i>sr</i> = <i>m</i> + σ and <i>qv</i> = <i>m</i> − σ, where σ = ±1. Here <i>t</i> &lt; <i>s</i> &lt; <i>q</i> ≤ <i>p</i> &lt; <i>P</i> ≤ <i>v</i> &lt; <i>r</i> and <i>s</i> ≤ <i>y</i>. We count <i>f</i> witnesses with <i>q</i> ≤ <i>y</i> (credit 4) and <i>g</i> with <i>q</i> &gt; <i>y</i> (credit 5). Each restores one unit to the lower bound.</p>
+    </section>
+    <section class="reading" id="sources">
+      <h2>Scope and sources</h2>
+      <p>For all <strong>78,496 prime starts</strong> with 5 ≤ <i>p</i> ≤ 1,000,000, the lower bounds sum to <strong>977,605,660</strong> twin-prime pairs. The smallest bound is 1. Only 24 intervals use supplementary witnesses, 91 in total. The final row uses <i>p</i> = 999,983 and <i>P</i> = 1,000,003.</p>
+      <p>Whether every such interval beyond this finite range contains a twin-prime pair remains open.</p>
+      <nav aria-label="Data sources"><a href="../papers/sifted-pairs/">Paper F</a><a href="https://github.com/BoWang-BDRI/Xiangrui-Wang-Collatz-Research/tree/main/twin-prime/paper/F-v1.1">GitHub data and verifier</a><a href="https://doi.org/10.5281/zenodo.25618559">Zenodo DOI 10.5281/zenodo.25618559</a></nav>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Xiangrui Wang</span><a href="#main">Back to lookup ↑</a></footer>
+</body>
+</html>

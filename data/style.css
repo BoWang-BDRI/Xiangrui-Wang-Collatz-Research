@@ -1,0 +1,114 @@
+:root {
+  --ink:#102e32; --teal:#00675e; --red:#aa4229; --muted:#465e5e;
+  --rule:#c6d1ca; --paper:#f8f7f2; --tint:#e8f0e9;
+  font: 100%/1.55 system-ui, sans-serif;
+  color: var(--ink); background: var(--paper);
+}
+* {box-sizing:border-box}
+body {margin:0}
+.wrap {max-width:1120px; width:90%; margin:auto}
+a {color:var(--teal); text-underline-offset:.22em}
+a:hover {color:var(--red)}
+.skip,.sr {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+.skip:focus {width:auto; height:auto; padding:12px; clip-path:none; background:white}
+.line,footer,.result-top,.lookup {display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap}
+header {border-bottom:1px solid var(--rule)}
+.line {min-height:80px}
+.brand, h1,h2,h3,.bound,.formula,i {font-family:Georgia,"Times New Roman",serif}
+.brand {display:flex; align-items:center; gap:11px; font-size:1.29rem; letter-spacing:-.03em; color:var(--ink); text-decoration:none}
+nav {display:flex; gap:.65rem 1.3rem; flex-wrap:wrap; font-size:.94rem}
+header nav {gap:clamp(1rem,3vw,2.4rem)}
+header nav a {font-size:.95rem; color:var(--ink); text-decoration:none; font-weight:550}
+.swap {border-left:1px solid var(--rule); padding-left:1.5rem; color:var(--teal)}
+header nav a:hover {text-decoration:underline}
+.intro {padding:clamp(2rem,4vw,3rem) 0 1.45rem; max-width:52rem}
+.eyebrow {font-size:.75rem; color:var(--teal); font-weight:700; letter-spacing:.105em; text-transform:uppercase}
+h1,h2,h3 {font-weight:400; line-height:1.15; margin:0}
+h1 {font-size:clamp(2.4rem,5.5vw,4.3rem); letter-spacing:-.045em; margin:.4rem 0 .65rem}
+h2 {font-size:clamp(1.6rem,3vw,2rem); letter-spacing:-.02em}
+h3 {font-size:1.45rem; margin-bottom:.75rem}
+.intro p {font-size:1.1rem; margin:.5rem 0}
+p.zh,.small,.hint,footer {color:var(--muted); font-size:.91rem}
+p.zh {line-height:1.8}
+.lookup {border-top:2px solid var(--ink); padding-top:1.25rem}
+form, .stepper, .input-row {display:flex; gap:.6rem; align-items:center}
+form {gap:1rem; flex-wrap:wrap}
+label {font-weight:650}
+button,input {font:inherit; color:var(--ink); padding:.6rem 1.1rem; border:1px solid #798d86; border-radius:5px; background:transparent; min-height:46px}
+button {cursor:pointer; font-weight:600; font-size:.96rem; white-space:nowrap; color:var(--teal)}
+button:hover:enabled {background:var(--tint)}
+button:disabled {opacity:.45; cursor:default}
+button.go {color:white; background:var(--teal); border-color:var(--teal)}
+button.go:hover {background:var(--ink)}
+input {width:10rem; min-width:0; font-variant-numeric:tabular-nums; background:white}
+:focus-visible {outline:3px solid var(--red); outline-offset:4px}
+input[aria-invalid="true"] {border-color:var(--red)}
+.hint {margin:.6rem 0; min-height:1.5em}
+.hint.error {color:var(--red); font-weight:500}
+#result {font-variant-numeric:tabular-nums}
+.result-top {margin:.6rem 0 1.05rem; gap:.4rem 1rem}
+.summary,.counts {display:grid; grid-template-columns:1fr 1fr; gap:2.5rem}
+.summary {padding:1.45rem 2rem; background:var(--tint); border-left:4px solid var(--teal); align-items:center}
+.bound {display:flex; align-items:baseline; gap:.8rem; font-size:1.35rem; line-height:1.2; flex-wrap:wrap}
+.bound strong {font-weight:400; font-size:clamp(3.4rem,6vw,4.8rem); color:var(--teal); letter-spacing:-.045em}
+#interval {font-size:.93rem; overflow-wrap:anywhere}
+.equation {border-left:1px solid #aec1b8; padding-left:2rem}
+.formula {font-size:clamp(1.24rem,2.3vw,1.6rem); line-height:1.35}
+#numbers {color:var(--teal); margin:.2rem 0 .5rem}
+.counts {padding:1.8rem 0 1.15rem}
+dl {display:grid; grid-template-columns:auto 1fr; margin:0}
+dt,dd,th,td {padding:.38rem .15rem; border-bottom:1px solid var(--rule)}
+dd {text-align:right; margin:0; font-weight:600}
+table {width:100%; border-collapse:collapse; text-align:right}
+th {font-weight:600; font-size:.91rem}
+th:first-child, td:first-child {text-align:left}
+tbody th {font-weight:400; font-size:1rem}
+.detail,details,.reading {padding:1.4rem 0; border-top:1px solid var(--rule)}
+.detail p,.counts p {margin:.4rem 0}
+.scroll {overflow-x:auto}
+.scroll table {margin:.7rem 0 0}
+.scroll th,.scroll td {padding:.45rem .65rem; white-space:nowrap}
+.scroll th:first-child,.scroll td:first-child {padding-left:0}
+details {margin-bottom:1.1rem}
+summary {color:var(--teal); cursor:pointer; font-weight:600}
+.checks {display:grid; grid-template-columns:max-content 1fr; gap:.55rem 1.7rem; padding:.3rem 0; font-family:Georgia,serif; font-size:1.1rem}
+#pass {color:var(--teal); font-weight:600}
+.reading p {max-width:52rem}
+footer.wrap {padding:1.5rem 0 2.5rem; margin-top:1.6rem; border-top:1px solid var(--rule)}
+@media(max-width:52rem) {
+  .summary,.counts {grid-template-columns:minmax(0,1fr); gap:1.3rem}
+  .summary {padding:1.25rem}
+  .equation {border-left:none; padding:1rem 0 0; border-top:1px solid #aec1b8}
+  .checks {grid-template-columns:1fr; gap:.25rem; font-size:1rem}
+  .checks span:nth-child(even) {color:var(--teal); margin-bottom:.6rem}
+}
+@media(max-width:38rem) {
+  .line {gap:.5rem; padding:10px 0}
+  header nav {gap:.65rem}
+  .swap {padding-left:.7rem}
+  .scroll thead {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+  .scroll table,.scroll tbody,.scroll tr {display:block}
+  .scroll tr {padding:.4rem 0; border-top:1px solid var(--rule)}
+  .scroll tbody td,.scroll tbody th {display:flex; justify-content:space-between; flex-wrap:wrap; border:0; padding:.2rem 0; font-size:.89rem}
+  .scroll tbody th::before {content:"Cell j"}
+  .scroll td:nth-child(2)::before {content:"Left"}
+  .scroll td:nth-child(3)::before {content:"Right"}
+  .scroll td:nth-child(4)::before {content:"Credit"}
+  .lookup,form {align-items:stretch; gap:.65rem}
+  form {flex-direction:column; width:100%}
+  .stepper,.input-row {width:100%}
+  input {flex:1}
+  .stepper button {flex:1}
+  .intro p {font-size:1rem}
+  p.zh {font-size:.89rem}
+  .intro {padding-bottom:.75rem}
+  .result-top {margin:0 0 .8rem}
+  .hint:empty {min-height:.25rem}
+  #interval,.counts table,.counts th,dl {font-size:.88rem}
+}
+@media(max-width:25rem) {
+  button {padding:.6rem .75rem}
+  .summary {padding:.95rem}
+  .bound {font-size:1.1rem}
+  .brand {width:100%}
+}
