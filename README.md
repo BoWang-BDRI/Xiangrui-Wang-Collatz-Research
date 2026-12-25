@@ -1,5 +1,7 @@
 # Xiangrui Wang — Mathematics Research
 
+[Research website](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/) · [中文主页](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/zh/) · [Preprints](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/#papers) · [Prime-square certificate lookup](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/data/)
+
 ### Bipolar-Dynamics Research Institute (BDRI)
 
 This repository is the public mathematical research index for **Xiangrui Wang** at the **Bipolar-Dynamics Research Institute (BDRI)**. The research program is organized around two complementary mathematical directions: **Collatz Research (Growth Law)** and **Twin Prime Research (Spatial Law)**.
