@@ -21,9 +21,9 @@ a:hover,.links a:hover,.go a:hover{color:var(--red);text-decoration:underline}
 h1,h2,h3,p,figure{margin:0}
 h1,h2,h3,.num{font-family:var(--serif);font-weight:400;line-height:1.13;letter-spacing:-.028em}
 .hero h1{font-size:clamp(2.6rem,6.35vw,5.32rem);letter-spacing:-.059em;margin:.26em 0 .34em}
-.hero h1 span{display:block;font-size:.34em;margin-top:.45em;letter-spacing:.16em;color:var(--teal)}
+.hero h1 .alternate{display:block;font-size:.34em;margin-top:.45em;letter-spacing:.16em;color:var(--teal)}
 :lang(zh-Hans) .hero h1{letter-spacing:.035em}
-:lang(zh-Hans) .hero h1 span{letter-spacing:0}
+:lang(zh-Hans) .hero h1 .alternate{letter-spacing:0}
 .intro p{font:1.35rem/1.58 var(--serif);max-width:36rem;color:#314b4e}
 :lang(zh-Hans) .intro p{font:1.14rem/1.95 var(--sans)}
 .links{margin-top:1.75rem;flex-wrap:wrap;row-gap:.75rem}
