@@ -3,14 +3,32 @@
 **Author:** Xiangrui Wang  
 **Research program:** Independent Number Theory Research  
 **Current direction:** **Spatial Law**  
-**Date:** September 22, 2026  
-**Zenodo DOI:** https://doi.org/10.5281/zenodo.22888216
+**Latest preprint** · [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559)
 
-## Current paper
+## Papers A–F
+
+[Publications and supporting files](paper/) · [BibTeX](paper/preprints.bib) · [Research roadmap](RESEARCH_ROADMAP.md)
+
+| Paper | Topic | Version DOI |
+|---|---|---|
+| F | Sifted pairs between consecutive prime squares | [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) |
+| E | Signed divisor sums near the square-root threshold | [10.5281/zenodo.25586543](https://doi.org/10.5281/zenodo.25586543) |
+| D | Cube-root sieving and signed divisor sums | [10.5281/zenodo.25472938](https://doi.org/10.5281/zenodo.25472938) |
+| C | Semiprimes and collisions in short prime-square windows | [10.5281/zenodo.25417080](https://doi.org/10.5281/zenodo.25417080) |
+| B | Crossing centers in triadic shells | [10.5281/zenodo.25132276](https://doi.org/10.5281/zenodo.25132276) |
+| A | Finite descent and inheritance bounds | [10.5281/zenodo.25171749](https://doi.org/10.5281/zenodo.25171749) |
+
+## Reproduce the finite certificate
+
+The [Paper F data directory](paper/F-v1.1/) contains the per-window counts and the 91 supplementary witnesses. The check uses integer arithmetic and the Python standard library. The full Zenodo archive also includes the enumeration programs and Lean checks.
+
+## September 2026 shell framework
+
+[Archived September 22](https://doi.org/10.5281/zenodo.22888216)
 
 **Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows**
 
-The current paper studies twin-prime windows through the continuous admissible shell chain
+The September paper studies twin-prime windows through the continuous admissible shell chain
 
 \[
 I_N=(3^N,3^{N+1}),\qquad N\ge2.
@@ -56,12 +74,12 @@ It is kept explicit rather than hidden inside a definition. Finite computation a
 
 ## Research roadmap
 
-- [`RESEARCH_ROADMAP.md`](RESEARCH_ROADMAP.md) — chronological route from bottom-level occupancy through prime-square localization to the current finite-boundary adaptive shell framework.
+- [`RESEARCH_ROADMAP.md`](RESEARCH_ROADMAP.md) — chronological route from bottom-level occupancy through prime-square localization to the December preprints.
 
 ## Repository contents
 
-- `paper/README.md` — current paper metadata and abstract.
-- `CITATION.cff` — current citation metadata.
+- `paper/README.md` — versioned preprints, summaries and downloads.
+- `CITATION.cff` — preferred citation for the certificate data.
 - `code/exact_integer_audit_v1_4.py` — historical exact finite regression audit.
 - `code/counterexample_condition_audit_v1_4.py` — historical counterexample-condition audit.
 
@@ -73,13 +91,6 @@ DOI: https://doi.org/10.5281/zenodo.22851583
 **A Complete Analysis of Twin Primes**, v1.4.2  
 DOI: https://doi.org/10.5281/zenodo.22701838
 
-## Citation
+## Citation and scope
 
-Please cite the current Zenodo record:
-
-> Wang, Xiangrui. *Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows*. Zenodo, 2026. DOI: 10.5281/zenodo.22888216.
-
-## Status
-
-The current DOI is the canonical archived record of the Spatial Law shell framework. Journal submission and independent peer review are separate from the Zenodo archive. The classical twin-prime conjecture remains open in the mathematical community pending independent acceptance of any proposed proof.
-
+Cite the version DOI of the work you use. For the certificate data, cite [Paper F v1.1](https://doi.org/10.5281/zenodo.25618559). For the shell identity, cite the [September framework](https://doi.org/10.5281/zenodo.22888216). The finite interval test leaves the universal question open.

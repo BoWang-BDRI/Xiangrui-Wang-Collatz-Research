@@ -18,7 +18,7 @@ This repository is the public mathematical research index for **Xiangrui Wang** 
 | Research branch | Current record | DOI / files |
 |---|---|---|
 | **Collatz Research — Growth Law** | *A Complete Analysis of the Collatz Conjecture* project record | [10.5281/zenodo.22246883](https://doi.org/10.5281/zenodo.22246883) |
-| **Twin Prime Research — Spatial Law** | *Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows* | [10.5281/zenodo.22888216](https://doi.org/10.5281/zenodo.22888216) · [`twin-prime/`](twin-prime/) · [roadmap](twin-prime/RESEARCH_ROADMAP.md) |
+| **Twin Prime Research — Spatial Law** | [Preprints A–F](twin-prime/paper/) · Paper F v1.1, consecutive prime squares | [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) · [Data and verification](twin-prime/paper/F-v1.1/) · [Roadmap](twin-prime/RESEARCH_ROADMAP.md) |
 | **Integer Arithmetic Growth Laws — Foundation Framework** | *整数四则运算生长法则* | [10.5281/zenodo.22959590](https://doi.org/10.5281/zenodo.22959590) |
 | **RB paper** | RB论文 | [10.5281/zenodo.22953186](https://doi.org/10.5281/zenodo.22953186) |
 | **Publication index** | Archived research papers | [`PUBLICATIONS.md`](PUBLICATIONS.md) |
@@ -209,7 +209,15 @@ W-NIGECT != STANDARD_COLLATZ_PROOF
 
 # II. Twin Prime Research — Spatial Law
 
-## Current paper
+## Latest preprint
+
+**Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates** (v1.1, December 25, 2026) · [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559)
+
+For each of the 78,496 primes $5\le p\le 10^6$, let $P$ be the next prime. The certificate gives a positive lower bound on twin pairs in every tested interval $(p^2,P^2)$. Those lower bounds sum to **977,605,660**. Positivity for all prime starts remains open.
+
+[Check the certificate](twin-prime/paper/F-v1.1/) · [Download the paper and reproduction package](https://zenodo.org/records/25618559) · [Browse papers A–F](twin-prime/paper/)
+
+## September 2026 shell framework
 
 ### **Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows**
 
@@ -218,7 +226,7 @@ W-NIGECT != STANDARD_COLLATZ_PROOF
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.22888216
 - **Research direction:** Twin Prime Research (**Spatial Law**)
 - **Research directory:** [`twin-prime/`](twin-prime/)
-- **Citation metadata:** [`twin-prime/CITATION.cff`](twin-prime/CITATION.cff)
+- [Shell framework and earlier records](twin-prime/paper/#september-2026-shell-framework)
 - **Previous canonical record:** *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1*, v2.0 — https://doi.org/10.5281/zenodo.22851583
 
 ### 1. Continuous admissible shell chain
@@ -290,7 +298,7 @@ ab\ge3A_N,
 
 so later sources cannot retroactively fill a completed shell. Each shell therefore freezes permanently after its predecessor projections have been fully processed.
 
-### 5. Current load-bearing theorem
+### 5. Open question for the shell framework
 
 The exact framework reduces the infinitude question along this shell chain to the non-full-coverage condition
 
@@ -306,12 +314,13 @@ The shell construction, projection completeness, exact accounting, and no-retroa
 
 ```text
 TWIN_PRIME_RESEARCH_DIRECTION = SPATIAL LAW
-TWIN_PRIME_CURRENT_PAPER = FINITE-BOUNDARY ADAPTIVE SHELLS AND EXACT MULTIPLICATIVE OCCUPANCY FOR TWIN-PRIME WINDOWS
-TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.22888216
+TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.25618559
+TWIN_PRIME_VERIFIED_PRIME_STARTS = 5 <= p <= 1000000 (78496 intervals)
+TWIN_PRIME_SHELL_FRAMEWORK_DOI = 10.5281/zenodo.22888216
 CONTINUOUS_ADMISSIBLE_SHELL = I_N = (3^N, 3^(N+1))
 EXACT_WINDOW_IDENTITY = T_N = C_N - Q_N = C_N - U_N + D_N
 UNIVERSAL_NON_FULL_COVERAGE_QN_LT_CN = PENDING
-PREVIOUS_TWIN_PRIME_DOI = 10.5281/zenodo.22851583
+PRE_SHELL_TWIN_PRIME_DOI = 10.5281/zenodo.22851583
 EARLIER_TWIN_PRIME_ARCHIVE_DOI = 10.5281/zenodo.22701838
 COMMUNITY_STATUS_OF_TWIN_PRIME_CONJECTURE = OPEN
 ```
@@ -335,7 +344,8 @@ The full paper chronology is maintained in [`PUBLICATIONS.md`](PUBLICATIONS.md).
 
 ## Independent number-theory branch
 
-1. **Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows** — `10.5281/zenodo.22888216`
+1. [December 2026 preprints A–F](twin-prime/paper/) · [BibTeX](twin-prime/paper/preprints.bib)
+2. **Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows** — `10.5281/zenodo.22888216`
    - Research direction: **Twin Prime Research (Spatial Law)**
    - Previous canonical record: *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1* — `10.5281/zenodo.22851583`
    - Earlier archive: *A Complete Analysis of Twin Primes* — `10.5281/zenodo.22701838`

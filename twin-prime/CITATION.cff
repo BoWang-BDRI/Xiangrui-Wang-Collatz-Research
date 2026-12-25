@@ -1,16 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the Zenodo record below."
-title: "Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows"
-type: article
+message: "For the certificate data, cite the preprint below. For other results, cite the corresponding version DOI in paper/preprints.bib."
+title: "Twin-prime research data and finite certificates"
+type: dataset
 authors:
   - family-names: Wang
     given-names: Xiangrui
     orcid: "https://orcid.org/0009-0003-5648-7874"
-version: "0.2"
-date-released: 2026-09-22
-doi: 10.5281/zenodo.22888216
-url: https://doi.org/10.5281/zenodo.22888216
-repository-code: https://github.com/BoWang-BDRI/Xiangrui-Wang-Collatz-Research/tree/main/twin-prime
+url: "https://github.com/BoWang-BDRI/Xiangrui-Wang-Collatz-Research/tree/main/twin-prime"
 keywords:
   - twin primes
   - number theory
@@ -21,3 +17,84 @@ keywords:
   - continuous admissible shells
   - exact window accounting
   - non-full coverage
+  - consecutive prime squares
+  - finite certificates
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates"
+  authors:
+    - family-names: Wang
+      given-names: Xiangrui
+      orcid: "https://orcid.org/0009-0003-5648-7874"
+  doi: "10.5281/zenodo.25618559"
+  url: "https://doi.org/10.5281/zenodo.25618559"
+  version: "1.1"
+  date-released: "2026-12-25"
+references:
+  - type: article
+    status: preprint
+    title: "Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.22888216"
+    url: "https://doi.org/10.5281/zenodo.22888216"
+    version: "0.2"
+    date-released: "2026-09-22"
+  - type: article
+    status: preprint
+    title: "Finite Descent and Uniform Bounds for Twin-Prime Inheritance in a Fixed-Origin Expansion"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25171749"
+    url: "https://doi.org/10.5281/zenodo.25171749"
+    version: "2.0"
+    date-released: "2026-12-14"
+  - type: article
+    status: preprint
+    title: "Existence of Twin Primes in Triadic Shells and Complete Blocking Criteria: Structural Constraints of Variable 3PQ Crossing Centers and Conditional Reductions"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25132276"
+    url: "https://doi.org/10.5281/zenodo.25132276"
+    version: "2.4"
+    date-released: "2026-12-13"
+  - type: article
+    status: preprint
+    title: "Semiprime Endpoints, Cross-Collision Uniqueness, and Sieve Bounds in Short Prime-Square Windows"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25417080"
+    url: "https://doi.org/10.5281/zenodo.25417080"
+    version: "2.2"
+    date-released: "2026-12-19"
+  - type: article
+    status: preprint
+    title: "Finite-order sieve certificates, same-product cancellation, and signed divisor sums for cube-root rough twin pairs"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25472938"
+    url: "https://doi.org/10.5281/zenodo.25472938"
+    version: "1.2"
+    date-released: "2026-12-21"
+  - type: article
+    status: preprint
+    title: "Signed divisor sums on shifted primes and rough semiprimes near the square-root threshold"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25586543"
+    url: "https://doi.org/10.5281/zenodo.25586543"
+    version: "1.1"
+    date-released: "2026-12-24"

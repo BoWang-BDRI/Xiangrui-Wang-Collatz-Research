@@ -2,7 +2,14 @@
 
 This repository includes an independent number-theory research branch on twin primes. The current branch is organized as a **Spatial Law**: predecessor odd integers generate exact multiplicative occupancy inside a continuous sequence of finite admissible shells.
 
-## Current paper
+## Consecutive prime squares
+
+The latest [preprint, Paper F v1.1](https://doi.org/10.5281/zenodo.25618559), studies intervals between the squares of consecutive primes. Its finite test covers every prime start from 5 through 1,000,000. The right endpoint of the last interval is $1{,}000{,}003^2$.
+
+- [Papers A–F, summaries and downloads](twin-prime/paper/)
+- [Data and verification for the finite certificate](twin-prime/paper/F-v1.1/)
+
+## September 2026 shell framework
 
 **Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows**  
 **Author:** Xiangrui Wang  
@@ -16,7 +23,7 @@ Previous canonical record: **Twin-Prime Generation Completeness: Strong Exact Lo
 
 Earlier archive: **A Complete Analysis of Twin Primes**, v1.4.2 — https://doi.org/10.5281/zenodo.22701838
 
-## Current architecture
+## Shell construction
 
 For each integer \(N\ge2\), define
 
@@ -107,7 +114,7 @@ ab\ge3A_N.
 
 Therefore a completed shell cannot be retroactively modified by sources born at or beyond its left boundary. The shell state is permanent after all predecessor projections are processed.
 
-## Current load-bearing theorem
+## Open question for the shells
 
 The final universal condition is
 
@@ -140,8 +147,7 @@ Finite computation remains an implementation check and counterexample search, no
 ## Repository material
 
 - [`twin-prime/README.md`](twin-prime/README.md) — current research summary.
-- [`twin-prime/paper/README.md`](twin-prime/paper/README.md) — current paper metadata and abstract.
-- [`twin-prime/CITATION.cff`](twin-prime/CITATION.cff) — current citation metadata.
+- [`twin-prime/paper/README.md`](twin-prime/paper/README.md) — preprints, supporting files and the shell abstract.
+- [`twin-prime/CITATION.cff`](twin-prime/CITATION.cff) — preferred citation for the certificate data.
 - [`twin-prime/RESEARCH_ROADMAP.md`](twin-prime/RESEARCH_ROADMAP.md) — chronological research route.
 - [`twin-prime/code/`](twin-prime/code/) — historical exact-integer audit scripts.
-

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Xiangrui Wang — Collatz Mathematics Research"
+title: "Xiangrui Wang — Mathematics Research"
 message: "If you use material from this research repository, please cite the relevant archived paper listed below."
 type: software
 authors:
@@ -86,3 +86,69 @@ references:
         given-names: "Xiangrui"
     doi: "10.5281/zenodo.22953186"
     url: "https://doi.org/10.5281/zenodo.22953186"
+  - type: article
+    status: preprint
+    title: "Finite Descent and Uniform Bounds for Twin-Prime Inheritance in a Fixed-Origin Expansion"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25171749"
+    url: "https://doi.org/10.5281/zenodo.25171749"
+    version: "2.0"
+    date-released: "2026-12-14"
+  - type: article
+    status: preprint
+    title: "Existence of Twin Primes in Triadic Shells and Complete Blocking Criteria: Structural Constraints of Variable 3PQ Crossing Centers and Conditional Reductions"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25132276"
+    url: "https://doi.org/10.5281/zenodo.25132276"
+    version: "2.4"
+    date-released: "2026-12-13"
+  - type: article
+    status: preprint
+    title: "Semiprime Endpoints, Cross-Collision Uniqueness, and Sieve Bounds in Short Prime-Square Windows"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25417080"
+    url: "https://doi.org/10.5281/zenodo.25417080"
+    version: "2.2"
+    date-released: "2026-12-19"
+  - type: article
+    status: preprint
+    title: "Finite-order sieve certificates, same-product cancellation, and signed divisor sums for cube-root rough twin pairs"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25472938"
+    url: "https://doi.org/10.5281/zenodo.25472938"
+    version: "1.2"
+    date-released: "2026-12-21"
+  - type: article
+    status: preprint
+    title: "Signed divisor sums on shifted primes and rough semiprimes near the square-root threshold"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25586543"
+    url: "https://doi.org/10.5281/zenodo.25586543"
+    version: "1.1"
+    date-released: "2026-12-24"
+  - type: article
+    status: preprint
+    title: "Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25618559"
+    url: "https://doi.org/10.5281/zenodo.25618559"
+    version: "1.1"
+    date-released: "2026-12-25"

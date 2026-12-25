@@ -1,11 +1,61 @@
-# Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows
+# Twin-prime preprints and supporting files
+
+**Xiangrui Wang** · [ORCID](https://orcid.org/0009-0003-5648-7874) · [Download BibTeX](preprints.bib)
+
+Each link below identifies one archived version. The letter labels distinguish research topics. Zenodo hosts the original files and rights statements.
+
+[Paper F data and Python check](F-v1.1/) · [Research roadmap](../RESEARCH_ROADMAP.md)
+
+## F. Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates
+
+2026-12-25 · v1.1 · [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) · [PDF](https://zenodo.org/records/25618559/files/Wang_Sifted_Pairs_v1.1.pdf) · [ZIP](https://zenodo.org/records/25618559/files/Wang_Sifted_Pairs_v1.1_Reproduction.zip)
+
+For consecutive primes $p<P$, the paper studies the interval $(p^2,P^2)$. It distinguishes random translations from these particular intervals and gives a finite certificate for all 78,496 prime starts with $5\le p\le 10^6$.
+
+For the complete finite range, the lower bounds sum to **977,605,660**. The full archive includes the Lean sources. [Checksums for the published PDF and ZIP](Zenodo-F-v1.1.sha256) are provided for download verification. All rights reserved.
+
+## E. Signed divisor sums on shifted primes and rough semiprimes near the square-root threshold
+
+2026-12-24 · v1.1 · [10.5281/zenodo.25586543](https://doi.org/10.5281/zenodo.25586543) · [PDF](https://zenodo.org/records/25586543/files/Wang_Signed_Divisor_Sums_v1.1.pdf) · [ZIP](https://zenodo.org/records/25586543/files/Wang_Signed_Divisor_Sums_v1.1_Reproduction.zip)
+
+Bounds truncated Möbius sums for shifted primes and semiprimes, including ranges with comparable modulus factors or a factor near the square root.
+
+## D. Finite-order sieve certificates, same-product cancellation, and signed divisor sums for cube-root rough twin pairs
+
+2026-12-21 · v1.2 · [10.5281/zenodo.25472938](https://doi.org/10.5281/zenodo.25472938) · [PDF](https://zenodo.org/records/25472938/files/Wang_Cube_Root_Sieve_Certificates_v1.2.pdf)
+
+Separates prime and semiprime endpoints after cube-root sieving. It compares separate linear sieves with a joint signed divisor sum.
+
+## C. Semiprime Endpoints, Cross-Collision Uniqueness, and Sieve Bounds in Short Prime-Square Windows
+
+2026-12-19 · v2.2 · [10.5281/zenodo.25417080](https://doi.org/10.5281/zenodo.25417080) · [PDF](https://zenodo.org/records/25417080/files/Wang_MCOM_PaperC.pdf) · [ZIP](https://zenodo.org/records/25417080/files/PaperC_v22_Replication.zip)
+
+Studies both endpoints in $(p^2,(p+2)^2)$. The right boundary uses $p+2$ even when it is composite.
+
+## B. Existence of Twin Primes in Triadic Shells and Complete Blocking Criteria: Structural Constraints of Variable 3PQ Crossing Centers and Conditional Reductions
+
+2026-12-13 · v2.4 · [10.5281/zenodo.25132276](https://doi.org/10.5281/zenodo.25132276) · [PDF](https://zenodo.org/records/25132276/files/Triadic_Shell_Twin_Primes_v2.4.pdf) · [Python](https://zenodo.org/records/25132276/files/verify_all_tables.py)
+
+Studies complete blocking around crossing centers in $(100\cdot3^n,300\cdot3^n)$ and gives conditional reductions for the existence of twin pairs.
+
+## A. Finite Descent and Uniform Bounds for Twin-Prime Inheritance in a Fixed-Origin Expansion
+
+2026-12-14 · v2.0 · [10.5281/zenodo.25171749](https://doi.org/10.5281/zenodo.25171749) · [PDF](https://zenodo.org/records/25171749/files/Wang_2026_Twin_Prime_Inheritance_v2.0.pdf) · [ZIP](https://zenodo.org/records/25171749/files/PaperA_v2.0_Code_Data_Repository.zip)
+
+For consecutive primes $p<q$, the paper assigns twin-prime left endpoints in $[10p+35,10q+35)$ to an inheritance graph and studies bounds on its depth and width.
+
+---
+
+## September 2026 shell framework
+
+**Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows**
 
 **Author:** Xiangrui Wang  
 **Date:** September 22, 2026  
 **Zenodo DOI:** https://doi.org/10.5281/zenodo.22888216  
 **Research direction:** Twin Prime Research (**Spatial Law**)
 
-## Abstract
+### Abstract
 
 We introduce an exact multiplicative-occupancy framework on the continuous geometric shell chain
 \[
@@ -29,16 +79,16 @@ Q_N<C_N
 \]
 for every \(N\), or more weakly for infinitely many \(N\). The reduction is exact; the universal non-full-coverage inequality is isolated as the remaining load-bearing theorem and is not assumed silently.
 
-## Canonical archived paper
+### Archived shell paper
 
 https://doi.org/10.5281/zenodo.22888216
 
-## Previous canonical record
+### Previous canonical record
 
 *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1*, v2.0  
 https://doi.org/10.5281/zenodo.22851583
 
-## Earlier archive
+### Earlier archive
 
 *A Complete Analysis of Twin Primes*, v1.4.2  
 https://doi.org/10.5281/zenodo.22701838

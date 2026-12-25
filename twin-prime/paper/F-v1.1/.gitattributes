@@ -1,0 +1,2 @@
+# Keep the exact line endings and SHA-256 of each archived table.
+*.csv -text !eol

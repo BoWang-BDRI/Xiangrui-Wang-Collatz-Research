@@ -1,11 +1,23 @@
 # 孪生素数研究路线｜Twin-Prime Research Roadmap
 
 **Researcher:** Xiangrui Wang  
-**Current canonical paper:** *Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows*  
+**September framework** · *Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows*<br>
 **Research direction:** **Twin Prime Research (Spatial Law)**  
-**Zenodo DOI:** https://doi.org/10.5281/zenodo.22888216  
+**September DOI** · https://doi.org/10.5281/zenodo.22888216<br>
 **Previous canonical record:** *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1*, v2.0 — https://doi.org/10.5281/zenodo.22851583  
-**Last roadmap consolidation:** 2026-09-22
+**Updated** 2026-12-25
+
+## 2026 年 12 月更新
+
+[论文 A–F 及原始附件](paper/) · [六篇预印本的 BibTeX](paper/preprints.bib) · [F 的逐窗数据与验证程序](paper/F-v1.1/)
+
+A 研究固定原点展开的继承关系，B 研究三倍壳中的交叉中心。C 研究 $(p^2,(p+2)^2)$。D、E 从立方根筛后的端点分类推进到带符号除数和。
+
+[F v1.1](https://doi.org/10.5281/zenodo.25618559) 把右界底数改为紧邻 $p$ 的下一素数 $P$。当 $P=p+2$ 时，C 和 F 的窗口相同。设 $S$ 为筛到 $\lfloor p^{4/5}\rfloor$ 后的完整格数，$D$ 为这些格中的合数端点数。对 $5\le p\le 10^6$ 的全部 78,496 个素数起点，逐窗证书给出 $S>0$ 和 $5D\le4S$，累计认证至少 977,605,660 对。对任意素数起点的正性仍待解决。
+
+## 2026 年 9 月的研究记录
+
+以下保留原阶段的编号与研究状态。
 
 > 本文件不是重新发明一套证明，而是把 Google Drive 中 2026-09-07 至 2026-09-20 的孪生素数研究记录按数学功能、时间顺序和当前状态压缩成一条可追踪研究路线。历史文件中的旧标签保留其当时语义；若后续研究修正了边界、量词或证明地位，以后续冻结节点和当前 v2.0 结构为准。
 
@@ -435,7 +447,7 @@ v1.3 吸收并强化：
 # VIII. 第八阶段：v2.0 统一架构
 
 **时间：2026-09-20**  
-**当前 canonical paper：** v2.0  
+**本阶段稿件** v2.0
 **DOI:** https://doi.org/10.5281/zenodo.22851583
 
 v2.0 的核心修复是
@@ -502,7 +514,7 @@ C0\Rightarrow\text{infinitely many twin primes}.
 # IX. 第九阶段：有限边界自适应壳与空间法则
 
 **时间：2026-09-21—22**  
-**当前 canonical DOI:** https://doi.org/10.5281/zenodo.22888216
+**本阶段 DOI** https://doi.org/10.5281/zenodo.22888216
 
 这一阶段把孪生素数研究从 prime-square exact locator 进一步压缩为连续三幂壳上的全局空间生成问题：
 
