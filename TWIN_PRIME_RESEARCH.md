@@ -2,11 +2,23 @@
 
 This repository includes an independent number-theory research branch on twin primes. The current branch is organized as a **Spatial Law**: predecessor odd integers generate exact multiplicative occupancy inside a continuous sequence of finite admissible shells.
 
+## Complete primorial periods
+
+A sieve leaves a cyclic list of surviving positions in each period. The last survivor is followed by the first one in the next copy. Three preprints ask different questions about this list.
+
+| Preprint | What is counted? | Result |
+|---|---|---|
+| [G · Single gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) | Distance to the next survivor | The most frequent gap changes from 105 to 210 at prime level 322,006,862,241,973. |
+| [H · Spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | Several successive gaps, grouped by total length or kept in order | The two ways of grouping starts can yield different typical lengths for the most frequent pattern. |
+| [J · Transitions](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) | Centre residues at successive survivors | Even with equally frequent residues, transitions with the same increment can have different counts. |
+
+These results refer to periodic sieves. The square intervals below concern the actual integers.
+
 ## Consecutive prime squares
 
-The latest [preprint, Paper F v1.1](https://doi.org/10.5281/zenodo.25618559), studies intervals between the squares of consecutive primes. Its finite test covers every prime start from 5 through 1,000,000. The right endpoint of the last interval is $1{,}000{,}003^2$.
+[Paper F v1.1](https://doi.org/10.5281/zenodo.25618559) studies intervals between the squares of consecutive primes. Its finite test covers every prime start from 5 through 1,000,000. The right endpoint of the last interval is $1{,}000{,}003^2$.
 
-- [Papers A–F, summaries and downloads](twin-prime/paper/)
+- [Papers A–H and J, summaries and downloads](twin-prime/paper/)
 - [Data and verification for the finite certificate](twin-prime/paper/F-v1.1/)
 
 ## September 2026 shell framework

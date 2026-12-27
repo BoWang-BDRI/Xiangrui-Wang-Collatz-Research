@@ -5,15 +5,25 @@
 **Research direction:** **Twin Prime Research (Spatial Law)**  
 **September DOI** · https://doi.org/10.5281/zenodo.22888216<br>
 **Previous canonical record:** *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1*, v2.0 — https://doi.org/10.5281/zenodo.22851583  
-**Updated** 2026-12-25
+**Updated** 2026-12-27
 
 ## 2026 年 12 月更新
 
-[论文 A–F 及原始附件](paper/) · [六篇预印本的 BibTeX](paper/preprints.bib) · [F 的逐窗数据与验证程序](paper/F-v1.1/)
+[论文 A–H 和 J 及原始附件](paper/) · [九篇预印本的 BibTeX](paper/preprints.bib) · [F 的逐窗数据与验证程序](paper/F-v1.1/)
 
 A 研究固定原点展开的继承关系，B 研究三倍壳中的交叉中心。C 研究 $(p^2,(p+2)^2)$。D、E 从立方根筛后的端点分类推进到带符号除数和。
 
 [F v1.1](https://doi.org/10.5281/zenodo.25618559) 把右界底数改为紧邻 $p$ 的下一素数 $P$。当 $P=p+2$ 时，C 和 F 的窗口相同。设 $S$ 为筛到 $\lfloor p^{4/5}\rfloor$ 后的完整格数，$D$ 为这些格中的合数端点数。对 $5\le p\le 10^6$ 的全部 78,496 个素数起点，逐窗证书给出 $S>0$ 和 $5D\le4S$，累计认证至少 977,605,660 对。对任意素数起点的正性仍待解决。
+
+### 完整周期中的间距、跨度与余类转移
+
+把筛后保留的位置按次序排成一圈，末位与下一周期的首位相连。三篇预印本分别研究这条序列的三个问题。
+
+- [G v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) 统计相邻两点间最常见的距离。在孪生筛的压缩坐标中，筛限达到素数 322,006,862,241,973 时，间距 210 首次超过 105。
+- [H v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) 比较连续几步的总跨度和有序间距。例如 $(6,9)$ 与 $(9,6)$ 的总跨度都是 15，按顺序计数时分成两类。对于 $2n+1,2n+31,2n+61$ 这组三式，连续两步的跨度 30 在素数层 353 首次超过跨度 15，之后始终领先于 15。此处只比较这两个跨度。
+- [J v1.0](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) 记录相邻幸存点的中心余类。即使各余类出现次数相同，增量相同的两种有向转移也可能出现不同次数。
+
+以上结论针对完整筛周期。要把周期上的频数用于特定整数区间，还需要控制该区间的分布误差。孪生素数是否有无穷多对仍是开放问题。
 
 ## 2026 年 9 月的研究记录
 

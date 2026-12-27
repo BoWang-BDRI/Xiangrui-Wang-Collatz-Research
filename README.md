@@ -20,7 +20,7 @@ This repository is the public mathematical research index for **Xiangrui Wang** 
 | Research branch | Current record | DOI / files |
 |---|---|---|
 | **Collatz Research — Growth Law** | *A Complete Analysis of the Collatz Conjecture* project record | [10.5281/zenodo.22246883](https://doi.org/10.5281/zenodo.22246883) |
-| **Twin Prime Research — Spatial Law** | [Preprints A–F](twin-prime/paper/) · Paper F v1.1, consecutive prime squares | [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) · [Data and verification](twin-prime/paper/F-v1.1/) · [Roadmap](twin-prime/RESEARCH_ROADMAP.md) |
+| **Twin Prime Research — Spatial Law** | [Preprints A–H and J](twin-prime/paper/) · [Paper H v1.3, modal spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) · [Paper F data and verification](twin-prime/paper/F-v1.1/) · [Roadmap](twin-prime/RESEARCH_ROADMAP.md) |
 | **Integer Arithmetic Growth Laws — Foundation Framework** | *整数四则运算生长法则* | [10.5281/zenodo.22959590](https://doi.org/10.5281/zenodo.22959590) |
 | **RB paper** | RB论文 | [10.5281/zenodo.22953186](https://doi.org/10.5281/zenodo.22953186) |
 | **Publication index** | Archived research papers | [`PUBLICATIONS.md`](PUBLICATIONS.md) |
@@ -211,13 +211,21 @@ W-NIGECT != STANDARD_COLLATZ_PROOF
 
 # II. Twin Prime Research — Spatial Law
 
-## Latest preprint
+## Gaps and transitions over complete periods
+
+[Paper G](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) asks which gap between consecutive survivors occurs most often. [Paper H](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) compares the most frequent total span with the most frequent ordered list of gaps. For example, the lists $(6,9)$ and $(9,6)$ both contribute to the span 15 but count separately when order matters. [Paper J](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) tracks the residue class of the next survivor.
+
+These preprints count survivors over complete sieve periods. The question of infinitely many twin primes remains open.
+
+[Abstracts, original PDFs and reproduction packages](twin-prime/paper/) · [Research website](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/) · [中文主页](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/zh/)
+
+## Paper F and consecutive prime squares
 
 **Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates** (v1.1, December 25, 2026) · [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559)
 
 For each of the 78,496 primes $5\le p\le 10^6$, let $P$ be the next prime. The certificate gives a positive lower bound on twin pairs in every tested interval $(p^2,P^2)$. Those lower bounds sum to **977,605,660**. Positivity for all prime starts remains open.
 
-[Check the certificate](twin-prime/paper/F-v1.1/) · [Download the paper and reproduction package](https://zenodo.org/records/25618559) · [Browse papers A–F](twin-prime/paper/)
+[Check the certificate](twin-prime/paper/F-v1.1/) · [Download the paper and reproduction package](https://zenodo.org/records/25618559) · [Browse papers A–H and J](twin-prime/paper/)
 
 ## September 2026 shell framework
 
@@ -316,7 +324,8 @@ The shell construction, projection completeness, exact accounting, and no-retroa
 
 ```text
 TWIN_PRIME_RESEARCH_DIRECTION = SPATIAL LAW
-TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.25618559
+TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.25690020
+TWIN_PRIME_SQUARE_CERTIFICATE_DOI = 10.5281/zenodo.25618559
 TWIN_PRIME_VERIFIED_PRIME_STARTS = 5 <= p <= 1000000 (78496 intervals)
 TWIN_PRIME_SHELL_FRAMEWORK_DOI = 10.5281/zenodo.22888216
 CONTINUOUS_ADMISSIBLE_SHELL = I_N = (3^N, 3^(N+1))
@@ -346,7 +355,7 @@ The full paper chronology is maintained in [`PUBLICATIONS.md`](PUBLICATIONS.md).
 
 ## Independent number-theory branch
 
-1. [December 2026 preprints A–F](twin-prime/paper/) · [BibTeX](twin-prime/paper/preprints.bib)
+1. [December 2026 preprints A–H and J](twin-prime/paper/) · [BibTeX](twin-prime/paper/preprints.bib)
 2. **Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows** — `10.5281/zenodo.22888216`
    - Research direction: **Twin Prime Research (Spatial Law)**
    - Previous canonical record: *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1* — `10.5281/zenodo.22851583`

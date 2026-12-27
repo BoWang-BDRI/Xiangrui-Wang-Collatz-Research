@@ -3,14 +3,17 @@
 **Author:** Xiangrui Wang  
 **Research program:** Independent Number Theory Research  
 **Current direction:** **Spatial Law**  
-**Latest preprint** · [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559)
+**Latest preprints** · [H v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) · [J v1.0](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) · [G v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/)
 
-## Papers A–F
+## Papers A–H and J
 
 [Publications and supporting files](paper/) · [BibTeX](paper/preprints.bib) · [Research roadmap](RESEARCH_ROADMAP.md)
 
 | Paper | Topic | Version DOI |
 |---|---|---|
+| H | [Modal spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) |
+| J | [Directed transitions between residue classes](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) | [10.5281/zenodo.25685636](https://doi.org/10.5281/zenodo.25685636) |
+| G | [Gap champions in the twin-prime sieve](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) | [10.5281/zenodo.25652769](https://doi.org/10.5281/zenodo.25652769) |
 | F | Sifted pairs between consecutive prime squares | [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) |
 | E | Signed divisor sums near the square-root threshold | [10.5281/zenodo.25586543](https://doi.org/10.5281/zenodo.25586543) |
 | D | Cube-root sieving and signed divisor sums | [10.5281/zenodo.25472938](https://doi.org/10.5281/zenodo.25472938) |

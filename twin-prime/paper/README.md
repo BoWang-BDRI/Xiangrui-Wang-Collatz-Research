@@ -6,6 +6,32 @@ Each link below identifies one archived version. The letter labels distinguish r
 
 [Paper F data and Python check](F-v1.1/) · [Research roadmap](../RESEARCH_ROADMAP.md)
 
+## H. Modal spans and ordered gaps in complete primorial sieves
+
+2026-12-27 · v1.3 · [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) · [Abstract](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) · [PDF](https://zenodo.org/records/25690020/files/Wang_Modal_Spans_v1.3_DOI_25690020.pdf) · [Reproduction ZIP](https://zenodo.org/records/25690020/files/PaperH_v1_3_Reproduction.zip)
+
+The paper compares the most frequent span of successive gaps with the most frequent ordered list of the same number of gaps. It gives asymptotic laws for pairs of linear forms and a finite test for fixed spans in larger systems.
+
+For the three forms $2n+1,2n+31,2n+61$, a span of 30 over two consecutive gaps first occurs more often than 15 at prime level 353 and stays ahead of 15 thereafter. This comparison leaves other spans unrestricted.
+
+[SHA-256 checksums for the PDF and ZIP](Zenodo-H-v1.3.sha256) · All rights reserved.
+
+## J. Transition biases on the complete twin sieve wheel — Equal increments, reversal and directed coefficients modulo seven
+
+2026-12-27 · v1.0 · [10.5281/zenodo.25685636](https://doi.org/10.5281/zenodo.25685636) · [Abstract](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) · [PDF](https://zenodo.org/records/25685636/files/Wang_Transition_Biases_v1.0_DOI_25685636.pdf) · [Reproduction ZIP](https://zenodo.org/records/25685636/files/PaperJ_Replication_v1_0.zip)
+
+Over a complete twin sieve period, centre residues can occur equally often even when transitions with the same increment differ in frequency. The paper studies reversal, the diagonal bias and a three-point obstruction. For modulus seven the sign certificate covers a finite interval of an exponential kernel. The sign of the full directional coefficient remains open.
+
+[SHA-256 checksums for the PDF and ZIP](Zenodo-J-v1.0.sha256) · All rights reserved.
+
+## G. Gap champions in the twin-prime sieve over complete primorial periods
+
+2026-12-26 · v1.1 · [10.5281/zenodo.25652769](https://doi.org/10.5281/zenodo.25652769) · [Abstract](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) · [PDF](https://zenodo.org/records/25652769/files/Wang_Gap_Champions_v1.1.pdf) · [Reproduction ZIP](https://zenodo.org/records/25652769/files/PaperG_MCOM_v02_Reproduction.zip)
+
+The paper counts cyclic gaps between successive residues $n$ for which $(2n+1)(2n+3)$ has no odd prime divisor up to the sieve level. Through level $10^{500}$ the successive most frequent distances are 3, 6, 15, 105, 210, 1365, 6930 and 60060. The classification concerns complete primorial periods.
+
+[SHA-256 checksums for the PDF and ZIP](Zenodo-G-v1.1.sha256) · All rights reserved.
+
 ## F. Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates
 
 2026-12-25 · v1.1 · [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) · [PDF](https://zenodo.org/records/25618559/files/Wang_Sifted_Pairs_v1.1.pdf) · [ZIP](https://zenodo.org/records/25618559/files/Wang_Sifted_Pairs_v1.1_Reproduction.zip)
