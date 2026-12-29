@@ -5,11 +5,11 @@
 **Research direction:** **Twin Prime Research (Spatial Law)**  
 **September DOI** · https://doi.org/10.5281/zenodo.22888216<br>
 **Previous canonical record:** *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1*, v2.0 — https://doi.org/10.5281/zenodo.22851583  
-**Updated** 2026-12-27
+**Updated** 2026-12-29
 
 ## 2026 年 12 月更新
 
-[论文 A–H 和 J 及原始附件](paper/) · [九篇预印本的 BibTeX](paper/preprints.bib) · [F 的逐窗数据与验证程序](paper/F-v1.1/)
+[论文 A–H、J、M 及原始附件](paper/) · [十篇预印本的 BibTeX](paper/preprints.bib) · [F 的逐窗数据与验证程序](paper/F-v1.1/)
 
 A 研究固定原点展开的继承关系，B 研究三倍壳中的交叉中心。C 研究 $(p^2,(p+2)^2)$。D、E 从立方根筛后的端点分类推进到带符号除数和。
 
@@ -24,6 +24,10 @@ A 研究固定原点展开的继承关系，B 研究三倍壳中的交叉中心�
 - [J v1.0](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) 记录相邻幸存点的中心余类。即使各余类出现次数相同，增量相同的两种有向转移也可能出现不同次数。
 
 以上结论针对完整筛周期。要把周期上的频数用于特定整数区间，还需要控制该区间的分布误差。孪生素数是否有无穷多对仍是开放问题。
+
+### 从四端点的同余重合到平方类
+
+[M v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) 研究四端点问题中出现的乘积 $(p^2-1)(9p^2-1)$。当 $p$ 是至少为 5 的素数时，利用两个 Pell 方程的基本解可以从乘积的平方自由部分恢复 $p$。只保留素因子集合能否恢复 $p$，仍是开放问题。
 
 ## 2026 年 9 月的研究记录
 

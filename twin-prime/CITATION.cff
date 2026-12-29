@@ -131,3 +131,14 @@ references:
     url: "https://doi.org/10.5281/zenodo.25685636"
     version: "1.0"
     date-released: "2026-12-27"
+  - type: article
+    status: preprint
+    title: "Square classes and prime supports of (p² − 1)(9p² − 1)"
+    authors:
+      - family-names: Wang
+        given-names: Xiangrui
+        orcid: "https://orcid.org/0009-0003-5648-7874"
+    doi: "10.5281/zenodo.25751417"
+    url: "https://doi.org/10.5281/zenodo.25751417"
+    version: "1.1"
+    date-released: "2026-12-29"

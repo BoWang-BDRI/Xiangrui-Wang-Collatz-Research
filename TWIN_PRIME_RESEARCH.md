@@ -18,7 +18,7 @@ These results refer to periodic sieves. The square intervals below concern the a
 
 [Paper F v1.1](https://doi.org/10.5281/zenodo.25618559) studies intervals between the squares of consecutive primes. Its finite test covers every prime start from 5 through 1,000,000. The right endpoint of the last interval is $1{,}000{,}003^2$.
 
-- [Papers A–H and J, summaries and downloads](twin-prime/paper/)
+- [Papers A–H, J and M, summaries and downloads](twin-prime/paper/)
 - [Data and verification for the finite certificate](twin-prime/paper/F-v1.1/)
 
 ## September 2026 shell framework

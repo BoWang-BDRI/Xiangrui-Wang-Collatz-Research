@@ -6,6 +6,16 @@ Each link below identifies one archived version. The letter labels distinguish r
 
 [Paper F data and Python check](F-v1.1/) · [Research roadmap](../RESEARCH_ROADMAP.md)
 
+## M. Square classes and prime supports of (p² − 1)(9p² − 1)
+
+2026-12-29 · v1.1 · [10.5281/zenodo.25751417](https://doi.org/10.5281/zenodo.25751417) · [Abstract](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) · [PDF](https://zenodo.org/records/25751417/files/Wang_Square_Classes_v1.1_DOI_25751417.pdf) · [Reproduction ZIP](https://zenodo.org/records/25751417/files/PaperM_Replication_v02_Review.zip)
+
+For a prime $p\ge 5$, the squarefree part of $(p^2-1)(9p^2-1)$ determines $p$ through two Pell equations. The question of whether the set of prime divisors alone determines $p$ remains open.
+
+The archive retains the v0.2 label of the computational materials used in the v1.1 preprint.
+
+[SHA-256 checksums for the PDF and ZIP](Zenodo-M-v1.1.sha256) · All rights reserved.
+
 ## H. Modal spans and ordered gaps in complete primorial sieves
 
 2026-12-27 · v1.3 · [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) · [Abstract](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) · [PDF](https://zenodo.org/records/25690020/files/Wang_Modal_Spans_v1.3_DOI_25690020.pdf) · [Reproduction ZIP](https://zenodo.org/records/25690020/files/PaperH_v1_3_Reproduction.zip)

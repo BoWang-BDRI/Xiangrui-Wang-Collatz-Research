@@ -3,14 +3,15 @@
 **Author:** Xiangrui Wang  
 **Research program:** Independent Number Theory Research  
 **Current direction:** **Spatial Law**  
-**Latest preprints** · [H v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) · [J v1.0](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) · [G v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/)
+**Latest preprints** · [M v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) · [H v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) · [J v1.0](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) · [G v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/)
 
-## Papers A–H and J
+## Papers A–H, J and M
 
 [Publications and supporting files](paper/) · [BibTeX](paper/preprints.bib) · [Research roadmap](RESEARCH_ROADMAP.md)
 
 | Paper | Topic | Version DOI |
 |---|---|---|
+| M | [Square classes and prime supports](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) | [10.5281/zenodo.25751417](https://doi.org/10.5281/zenodo.25751417) |
 | H | [Modal spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) |
 | J | [Directed transitions between residue classes](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) | [10.5281/zenodo.25685636](https://doi.org/10.5281/zenodo.25685636) |
 | G | [Gap champions in the twin-prime sieve](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) | [10.5281/zenodo.25652769](https://doi.org/10.5281/zenodo.25652769) |

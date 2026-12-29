@@ -20,7 +20,7 @@ This repository is the public mathematical research index for **Xiangrui Wang** 
 | Research branch | Current record | DOI / files |
 |---|---|---|
 | **Collatz Research — Growth Law** | *A Complete Analysis of the Collatz Conjecture* project record | [10.5281/zenodo.22246883](https://doi.org/10.5281/zenodo.22246883) |
-| **Twin Prime Research — Spatial Law** | [Preprints A–H and J](twin-prime/paper/) · [Paper H v1.3, modal spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) · [Paper F data and verification](twin-prime/paper/F-v1.1/) · [Roadmap](twin-prime/RESEARCH_ROADMAP.md) |
+| **Twin Prime Research — Spatial Law** | [Preprints A–H, J and M](twin-prime/paper/) · [Paper H v1.3, modal spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) · [Paper F data and verification](twin-prime/paper/F-v1.1/) · [Roadmap](twin-prime/RESEARCH_ROADMAP.md) |
 | **Integer Arithmetic Growth Laws — Foundation Framework** | *整数四则运算生长法则* | [10.5281/zenodo.22959590](https://doi.org/10.5281/zenodo.22959590) |
 | **RB paper** | RB论文 | [10.5281/zenodo.22953186](https://doi.org/10.5281/zenodo.22953186) |
 | **Publication index** | Archived research papers | [`PUBLICATIONS.md`](PUBLICATIONS.md) |
@@ -219,13 +219,17 @@ These preprints count survivors over complete sieve periods. The question of inf
 
 [Abstracts, original PDFs and reproduction packages](twin-prime/paper/) · [Research website](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/) · [中文主页](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/zh/)
 
+## A question about prime divisors
+
+[Paper M](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) studies a product that arises when four candidate primes share congruence conditions. Two Pell equations recover a prime $p\ge 5$ from the squarefree part of $(p^2-1)(9p^2-1)$. Whether the set of prime divisors suffices remains open.
+
 ## Paper F and consecutive prime squares
 
 **Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates** (v1.1, December 25, 2026) · [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559)
 
 For each of the 78,496 primes $5\le p\le 10^6$, let $P$ be the next prime. The certificate gives a positive lower bound on twin pairs in every tested interval $(p^2,P^2)$. Those lower bounds sum to **977,605,660**. Positivity for all prime starts remains open.
 
-[Check the certificate](twin-prime/paper/F-v1.1/) · [Download the paper and reproduction package](https://zenodo.org/records/25618559) · [Browse papers A–H and J](twin-prime/paper/)
+[Check the certificate](twin-prime/paper/F-v1.1/) · [Download the paper and reproduction package](https://zenodo.org/records/25618559) · [Browse papers A–H, J and M](twin-prime/paper/)
 
 ## September 2026 shell framework
 
@@ -355,7 +359,7 @@ The full paper chronology is maintained in [`PUBLICATIONS.md`](PUBLICATIONS.md).
 
 ## Independent number-theory branch
 
-1. [December 2026 preprints A–H and J](twin-prime/paper/) · [BibTeX](twin-prime/paper/preprints.bib)
+1. [December 2026 preprints A–H, J and M](twin-prime/paper/) · [BibTeX](twin-prime/paper/preprints.bib)
 2. **Finite-Boundary Adaptive Shells and Exact Multiplicative Occupancy for Twin-Prime Windows** — `10.5281/zenodo.22888216`
    - Research direction: **Twin Prime Research (Spatial Law)**
    - Previous canonical record: *Twin-Prime Generation Completeness: Strong Exact Localization Operator and Core Candidate Theorems C0/C1* — `10.5281/zenodo.22851583`
