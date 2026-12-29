@@ -6,6 +6,16 @@ Each link below identifies one archived version. The letter labels distinguish r
 
 [Paper F data and Python check](F-v1.1/) · [Research roadmap](../RESEARCH_ROADMAP.md)
 
+## D. Sign changes in divisor bands for sifted pairs at distance two
+
+2026-12-29 · v1.3 · [10.5281/zenodo.25759971](https://doi.org/10.5281/zenodo.25759971) · [Abstract](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/cube-root-sieve/) · [PDF](https://zenodo.org/records/25759971/files/Wang_Sign_Changes_v1.3_DOI_25759971.pdf) · [Reproduction ZIP](https://zenodo.org/records/25759971/files/PaperD_Replication_v1_3.zip)
+
+The paper compares two nearby cutoffs in a signed sieve sum. Selected divisor bands near the sieving limit can alternate in sign. At fixed powers above that limit, a band of the same ratio eventually contributes a smaller negative term. The sign of the full complementary sum remains open.
+
+[Earlier preprint, v1.2](https://doi.org/10.5281/zenodo.25472938)
+
+[SHA-256 checksums for the PDF and ZIP](Zenodo-D-v1.3.sha256) · All rights reserved.
+
 ## M. Square classes and prime supports of (p² − 1)(9p² − 1)
 
 2026-12-29 · v1.1 · [10.5281/zenodo.25751417](https://doi.org/10.5281/zenodo.25751417) · [Abstract](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) · [PDF](https://zenodo.org/records/25751417/files/Wang_Square_Classes_v1.1_DOI_25751417.pdf) · [Reproduction ZIP](https://zenodo.org/records/25751417/files/PaperM_Replication_v02_Review.zip)
@@ -55,12 +65,6 @@ For the complete finite range, the lower bounds sum to **977,605,660**. The full
 2026-12-24 · v1.1 · [10.5281/zenodo.25586543](https://doi.org/10.5281/zenodo.25586543) · [PDF](https://zenodo.org/records/25586543/files/Wang_Signed_Divisor_Sums_v1.1.pdf) · [ZIP](https://zenodo.org/records/25586543/files/Wang_Signed_Divisor_Sums_v1.1_Reproduction.zip)
 
 Bounds truncated Möbius sums for shifted primes and semiprimes, including ranges with comparable modulus factors or a factor near the square root.
-
-## D. Finite-order sieve certificates, same-product cancellation, and signed divisor sums for cube-root rough twin pairs
-
-2026-12-21 · v1.2 · [10.5281/zenodo.25472938](https://doi.org/10.5281/zenodo.25472938) · [PDF](https://zenodo.org/records/25472938/files/Wang_Cube_Root_Sieve_Certificates_v1.2.pdf)
-
-Separates prime and semiprime endpoints after cube-root sieving. It compares separate linear sieves with a joint signed divisor sum.
 
 ## C. Semiprime Endpoints, Cross-Collision Uniqueness, and Sieve Bounds in Short Prime-Square Windows
 

@@ -142,13 +142,13 @@ Xiangrui Wang is the sole author of these ten Zenodo preprints. The letters iden
 
 | Paper | Date | Version | Preprint | DOI |
 |---|---|---|---|---|
+| **D** | 2026-12-29 | 1.3 | [Sign changes in divisor bands for sifted pairs at distance two](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/cube-root-sieve/) | [10.5281/zenodo.25759971](https://doi.org/10.5281/zenodo.25759971) |
 | **M** | 2026-12-29 | 1.1 | [Square classes and prime supports of (p² − 1)(9p² − 1)](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) | [10.5281/zenodo.25751417](https://doi.org/10.5281/zenodo.25751417) |
 | **H** | 2026-12-27 | 1.3 | [Modal spans and ordered gaps in complete primorial sieves](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) |
 | **J** | 2026-12-27 | 1.0 | [Transition biases on the complete twin sieve wheel — Equal increments, reversal and directed coefficients modulo seven](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) | [10.5281/zenodo.25685636](https://doi.org/10.5281/zenodo.25685636) |
 | **G** | 2026-12-26 | 1.1 | [Gap champions in the twin-prime sieve over complete primorial periods](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) | [10.5281/zenodo.25652769](https://doi.org/10.5281/zenodo.25652769) |
 | **F** | 2026-12-25 | 1.1 | Sifted pairs between consecutive prime squares: random translations, semiprime counts and finite certificates | [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) |
 | **E** | 2026-12-24 | 1.1 | Signed divisor sums on shifted primes and rough semiprimes near the square-root threshold | [10.5281/zenodo.25586543](https://doi.org/10.5281/zenodo.25586543) |
-| **D** | 2026-12-21 | 1.2 | Finite-order sieve certificates, same-product cancellation, and signed divisor sums for cube-root rough twin pairs | [10.5281/zenodo.25472938](https://doi.org/10.5281/zenodo.25472938) |
 | **C** | 2026-12-19 | 2.2 | Semiprime Endpoints, Cross-Collision Uniqueness, and Sieve Bounds in Short Prime-Square Windows | [10.5281/zenodo.25417080](https://doi.org/10.5281/zenodo.25417080) |
 | **B** | 2026-12-13 | 2.4 | Existence of Twin Primes in Triadic Shells and Complete Blocking Criteria: Structural Constraints of Variable 3PQ Crossing Centers and Conditional Reductions | [10.5281/zenodo.25132276](https://doi.org/10.5281/zenodo.25132276) |
 | **A** | 2026-12-14 | 2.0 | Finite Descent and Uniform Bounds for Twin-Prime Inheritance in a Fixed-Origin Expansion | [10.5281/zenodo.25171749](https://doi.org/10.5281/zenodo.25171749) |
@@ -198,7 +198,7 @@ LATEST_PROJECT_PROOF_DOI = 10.5281/zenodo.22246883
 COMMUNITY_STATUS_OF_COLLATZ = OPEN
 
 TWIN_PRIME_RESEARCH_DIRECTION = SPATIAL LAW
-TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.25690020
+TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.25759971
 TWIN_PRIME_SQUARE_CERTIFICATE_DOI = 10.5281/zenodo.25618559
 TWIN_PRIME_VERIFIED_PRIME_STARTS = 5 <= p <= 1000000 (78496 intervals)
 TWIN_PRIME_SHELL_FRAMEWORK_DOI = 10.5281/zenodo.22888216

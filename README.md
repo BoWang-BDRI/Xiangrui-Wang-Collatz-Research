@@ -20,7 +20,7 @@ This repository is the public mathematical research index for **Xiangrui Wang** 
 | Research branch | Current record | DOI / files |
 |---|---|---|
 | **Collatz Research — Growth Law** | *A Complete Analysis of the Collatz Conjecture* project record | [10.5281/zenodo.22246883](https://doi.org/10.5281/zenodo.22246883) |
-| **Twin Prime Research — Spatial Law** | [Preprints A–H, J and M](twin-prime/paper/) · [Paper H v1.3, modal spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) · [Paper F data and verification](twin-prime/paper/F-v1.1/) · [Roadmap](twin-prime/RESEARCH_ROADMAP.md) |
+| **Twin Prime Research — Spatial Law** | [Preprints A–H, J and M](twin-prime/paper/) · [Paper D v1.3, sign changes in divisor bands](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/cube-root-sieve/) | [10.5281/zenodo.25759971](https://doi.org/10.5281/zenodo.25759971) · [Paper F data and verification](twin-prime/paper/F-v1.1/) · [Roadmap](twin-prime/RESEARCH_ROADMAP.md) |
 | **Integer Arithmetic Growth Laws — Foundation Framework** | *整数四则运算生长法则* | [10.5281/zenodo.22959590](https://doi.org/10.5281/zenodo.22959590) |
 | **RB paper** | RB论文 | [10.5281/zenodo.22953186](https://doi.org/10.5281/zenodo.22953186) |
 | **Publication index** | Archived research papers | [`PUBLICATIONS.md`](PUBLICATIONS.md) |
@@ -211,6 +211,12 @@ W-NIGECT != STANDARD_COLLATZ_PROOF
 
 # II. Twin Prime Research — Spatial Law
 
+## Signed divisor sums
+
+[Paper D v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/cube-root-sieve/) shows that divisor bands near the sieve cutoff $z=\lfloor Y^\alpha\rfloor$ can alternate in sign. For a band starting at $Y^\theta$ with $1/3\le\alpha<\theta<1/2$ and a fixed ratio of endpoints, the contribution is eventually negative. The sign of the full complementary sum remains open.
+
+[Preprint and replication files · 10.5281/zenodo.25759971](https://doi.org/10.5281/zenodo.25759971)
+
 ## Gaps and transitions over complete periods
 
 [Paper G](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) asks which gap between consecutive survivors occurs most often. [Paper H](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) compares the most frequent total span with the most frequent ordered list of gaps. For example, the lists $(6,9)$ and $(9,6)$ both contribute to the span 15 but count separately when order matters. [Paper J](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) tracks the residue class of the next survivor.
@@ -221,7 +227,9 @@ These preprints count survivors over complete sieve periods. The question of inf
 
 ## A question about prime divisors
 
-[Paper M](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) studies a product that arises when four candidate primes share congruence conditions. Two Pell equations recover a prime $p\ge 5$ from the squarefree part of $(p^2-1)(9p^2-1)$. Whether the set of prime divisors suffices remains open.
+[Paper M v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) studies a product that arises when four candidate primes share congruence conditions. Two Pell equations recover a prime $p\ge 5$ from the squarefree part of $(p^2-1)(9p^2-1)$. Whether the set of prime divisors suffices remains open.
+
+[Preprint and replication files · 10.5281/zenodo.25751417](https://doi.org/10.5281/zenodo.25751417)
 
 ## Paper F and consecutive prime squares
 
@@ -328,7 +336,7 @@ The shell construction, projection completeness, exact accounting, and no-retroa
 
 ```text
 TWIN_PRIME_RESEARCH_DIRECTION = SPATIAL LAW
-TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.25690020
+TWIN_PRIME_CURRENT_DOI = 10.5281/zenodo.25759971
 TWIN_PRIME_SQUARE_CERTIFICATE_DOI = 10.5281/zenodo.25618559
 TWIN_PRIME_VERIFIED_PRIME_STARTS = 5 <= p <= 1000000 (78496 intervals)
 TWIN_PRIME_SHELL_FRAMEWORK_DOI = 10.5281/zenodo.22888216

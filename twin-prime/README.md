@@ -3,7 +3,7 @@
 **Author:** Xiangrui Wang  
 **Research program:** Independent Number Theory Research  
 **Current direction:** **Spatial Law**  
-**Latest preprints** · [M v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) · [H v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) · [J v1.0](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) · [G v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/)
+**Latest preprints** · [D v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/cube-root-sieve/) · [M v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) · [H v1.3](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) · [J v1.0](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) · [G v1.1](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/)
 
 ## Papers A–H, J and M
 
@@ -11,13 +11,13 @@
 
 | Paper | Topic | Version DOI |
 |---|---|---|
+| D | [Sign changes in divisor bands](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/cube-root-sieve/) | [10.5281/zenodo.25759971](https://doi.org/10.5281/zenodo.25759971) |
 | M | [Square classes and prime supports](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/square-classes/) | [10.5281/zenodo.25751417](https://doi.org/10.5281/zenodo.25751417) |
 | H | [Modal spans and ordered gaps](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/modal-spans/) | [10.5281/zenodo.25690020](https://doi.org/10.5281/zenodo.25690020) |
 | J | [Directed transitions between residue classes](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/transition-biases/) | [10.5281/zenodo.25685636](https://doi.org/10.5281/zenodo.25685636) |
 | G | [Gap champions in the twin-prime sieve](https://bowang-bdri.github.io/Xiangrui-Wang-Collatz-Research/papers/gap-champions/) | [10.5281/zenodo.25652769](https://doi.org/10.5281/zenodo.25652769) |
 | F | Sifted pairs between consecutive prime squares | [10.5281/zenodo.25618559](https://doi.org/10.5281/zenodo.25618559) |
 | E | Signed divisor sums near the square-root threshold | [10.5281/zenodo.25586543](https://doi.org/10.5281/zenodo.25586543) |
-| D | Cube-root sieving and signed divisor sums | [10.5281/zenodo.25472938](https://doi.org/10.5281/zenodo.25472938) |
 | C | Semiprimes and collisions in short prime-square windows | [10.5281/zenodo.25417080](https://doi.org/10.5281/zenodo.25417080) |
 | B | Crossing centers in triadic shells | [10.5281/zenodo.25132276](https://doi.org/10.5281/zenodo.25132276) |
 | A | Finite descent and inheritance bounds | [10.5281/zenodo.25171749](https://doi.org/10.5281/zenodo.25171749) |
