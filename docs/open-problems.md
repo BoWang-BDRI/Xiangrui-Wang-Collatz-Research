@@ -23,7 +23,7 @@ A mathematically relevant objection should identify at least one exact item such
 
 - a positive odd integer violating the claimed dyadic decomposition or standard inverse grammar;
 - a stated interface class that is not exhaustive;
-- a pair \((q,a)\) satisfying the hypotheses of the rooted-suffix closure theorem but violating its conclusion;
+- a pair $(q,a)$ satisfying the hypotheses of the rooted-suffix closure theorem but violating its conclusion;
 - an exact legal orbit contradicting rooted-suffix totality;
 - a specific implication whose hypotheses hold while its conclusion fails.
 
@@ -33,14 +33,14 @@ General statements that an exception may exist are not by themselves a refutatio
 
 The following formulas have classical or elementary antecedents and must not be presented as standalone first discoveries without citation:
 
-- affine Collatz ledgers involving powers of \(2\) and \(3\);
-- one-step inverse formula \((2^aq-1)/3\);
-- direct-to-root values \((4^m-1)/3\);
+- affine Collatz ledgers involving powers of $2$ and $3$;
+- one-step inverse formula $(2^aq-1)/3$;
+- direct-to-root values $(4^m-1)/3$;
 - standard parity/valuation encodings.
 
 The research program's distinctive organization to be audited for prior art includes:
 
-- dyadic base-map interpretation of \(A(n)=\operatorname{oddpart}(n+1)\);
+- dyadic base-map interpretation of $A(n)=\operatorname{oddpart}(n+1)$;
 - ROOT / LIVE / SOURCE entrance semantics;
 - internal-entry versus one-time-source distinction;
 - first-hit entrance ownership;
@@ -52,23 +52,23 @@ The research program's distinctive organization to be audited for prior art incl
 
 The following finite exact structures form the current continuation:
 
-- affine correction \(C_w\);
+- affine correction $C_w$;
 - multiplicative gap
-  \[
+  $$
   P_w=2^{A_K}-3^K;
-  \]
+  $$
 - actual height margin
-  \[
+  $$
   H_w(n_0)=C_w-P_wn_0;
-  \]
-- partial-tail quantities \(P^\partial,H^\partial\);
-- exact \(2\)-adic branch-separation depth;
+  $$
+- partial-tail quantities $P^\partial,H^\partial$;
+- exact $2$-adic branch-separation depth;
 - root-anchored finite certificates.
 
 Open refinement questions include:
 
 - classify port-resolved finite valuation-word families;
-- quantify first-hit onset for higher LIVE ports \(85,341,5461,\ldots\);
+- quantify first-hit onset for higher LIVE ports $85,341,5461,\ldots$;
 - organize the inverse trees into a compact MergeDAG representation;
 - determine which finite parity/stopping-window phenomena reduce to exact port-anchored certificate classes.
 
@@ -76,11 +76,11 @@ Open refinement questions include:
 
 The finite paradoxical-window condition can be translated into exact height coordinates:
 
-\[
+$$
 P^\partial>0,
 \qquad
 H^\partial\ge0.
-\]
+$$
 
 The active structural task is to classify all legal port-anchored certificates satisfying these inequalities and compare the resulting solution set with the known finite catalog.
 

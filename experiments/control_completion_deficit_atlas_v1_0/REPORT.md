@@ -4,13 +4,13 @@
 
 The input theorem is the frozen four-mode positive-odd control system
 
-\[
+$$
 V_{\mu,c}(n)=\operatorname{oddpart}(\mu n+c),
 \qquad (\mu,c)\in\{1,3\}^2.
-\]
+$$
 
 This experiment freezes the realized route to the passive branch
-\(T(n)=V_{3,1}(n)\). The other three modes are local counterfactual options.
+$T(n)=V_{3,1}(n)$. The other three modes are local counterfactual options.
 The reset and best-hidden deficits are sums of local comparisons, not distances
 between two realized trajectories.
 
@@ -38,10 +38,10 @@ required exact checks. The states 1 and 3 were handled separately from the
 
 The passive height cocycle was also replayed:
 
-\[
+$$
 \sum_{k<K}g_k=\log_2(n_K/n_0),
 \qquad g_k=-\epsilon_k+\eta_k.
-\]
+$$
 
 The maximum absolute floating evaluation residual across the two full scan
 tiers was `7.106e-15`; the state transitions themselves were exact integers.
@@ -124,10 +124,10 @@ move. This is a useful control-loss signature, not a forward prediction.
 The upper mechanical word and the candidate odd-return formula agreed at all
 first 1,000,000 indices with no intercept or indexing correction:
 
-\[
+$$
 a_i=1+\lfloor(i+1)\log_2(3/2)\rfloor
 -\lfloor i\log_2(3/2)\rfloor.
-\]
+$$
 
 The finite prefix had frequencies `a=1: 0.415038` and `a=2: 0.584962`, no
 consecutive `a=1`, maximum F2 run 2, and the complete macro partition

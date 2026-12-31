@@ -34,45 +34,45 @@ The [Paper F data directory](paper/F-v1.1/) contains the per-window counts and t
 
 The September paper studies twin-prime windows through the continuous admissible shell chain
 
-\[
+$$
 I_N=(3^N,3^{N+1}),\qquad N\ge2.
-\]
+$$
 
 All predecessor odd integers below the left boundary are retained as sources. Their actual odd products are projected into the current shell, deduplicated by landing position, and only then classified as composite occupancy, prime residuals, and twin-prime windows.
 
 The shell capacity is
 
-\[
+$$
 C_N=3^{N-1},
-\]
+$$
 
 and the exact twin-window count is
 
-\[
+$$
 \boxed{T_N=C_N-Q_N=C_N-U_N+D_N}.
-\]
+$$
 
 The normalized entry law
 
-\[
+$$
 1<\frac{a}{A_N}b<3
-\]
+$$
 
 has the same form at every scale, while
 
-\[
+$$
 a\ge A_N,\ b\ge3
 \Longrightarrow
 ab\ge3A_N
-\]
+$$
 
 gives the no-retroactive-fill property: completed shells are permanent.
 
 The final universal load-bearing condition is
 
-\[
+$$
 \boxed{Q_N<C_N}.
-\]
+$$
 
 It is kept explicit rather than hidden inside a definition. Finite computation and exact identities are not substituted for a universal proof.
 

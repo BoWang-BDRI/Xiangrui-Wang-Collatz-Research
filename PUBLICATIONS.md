@@ -10,7 +10,7 @@ This page indexes the archived mathematical papers associated with the public re
 
 - **Author:** Xiangrui Wang
 - **Role:** foundational framework record for the arithmetic-growth research program
-- **Core reference-kernel branch:** \(A(N)=\operatorname{oddpart}(N+1)\)
+- **Core reference-kernel branch:** $A(N)=\operatorname{oddpart}(N+1)$
 - **Core structural results:** unique core decomposition, strict descent, canonical finite addresses, root-entry partition, binary block deletion, exact dyadic-window counting, zero-count depth, recursive generation, and affine upper-layer interfaces
 - **Scope boundary:** the paper freezes the state-space framework; global dynamics of any specific upper-layer branch require separate proofs
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.22959590
@@ -62,8 +62,8 @@ This page indexes the archived mathematical papers associated with the public re
 
 - **Author:** Xiangrui Wang
 - **Main result:** Wang Nonzero Integer Global Exact Control Theorem (W-NIGECT)
-- **Active control domain:** \(\mathbb Z\setminus\{0\}\)
-- **Target domain:** all integers \(\mathbb Z\)
+- **Active control domain:** $\mathbb Z\setminus\{0\}$
+- **Target domain:** all integers $\mathbb Z$
 - **Status:** PROVED / FROZEN
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.22109060
 
@@ -73,8 +73,8 @@ This page indexes the archived mathematical papers associated with the public re
 
 - **作者：** Xiangrui Wang
 - **主要结果：** 王氏非零整数全局精确控制定理（W-NIGECT）
-- **活动控制域：** \(\mathbb Z\setminus\{0\}\)
-- **目标域：** 全部整数 \(\mathbb Z\)
+- **活动控制域：** $\mathbb Z\setminus\{0\}$
+- **目标域：** 全部整数 $\mathbb Z$
 - **状态：** PROVED / FROZEN
 - **Zenodo DOI：** https://doi.org/10.5281/zenodo.22108987
 
@@ -85,8 +85,8 @@ This page indexes the archived mathematical papers associated with the public re
 **Dyadic Base Map, Threefold Folding, Rooted Generative Coverage, and Global Normalization in the Accelerated Collatz Odd System (A Complete Analysis of the Collatz Conjecture)**
 
 - **Author:** Xiangrui Wang
-- **Core objects:** \(A(n)=\operatorname{oddpart}(n+1)\), power lifts \(P_a(q)=2^aq-1\), accelerated map \(U(n)=\operatorname{oddpart}(3n+1)\), threefold identification \(3(N+1)\), direct-root family \(G_m=(4^m-1)/3\), exact inverse words, and rooted generative objects carrying finite standard-\(U\) suffix genealogy
-- **Proof architecture:** bottom-level dyadic generation \(\to\) threefold identification/deformation \(\to\) exact interface grammar \(\to\) rooted generative coverage \(\to\) project global normalization claim
+- **Core objects:** $A(n)=\operatorname{oddpart}(n+1)$, power lifts $P_a(q)=2^aq-1$, accelerated map $U(n)=\operatorname{oddpart}(3n+1)$, threefold identification $3(N+1)$, direct-root family $G_m=(4^m-1)/3$, exact inverse words, and rooted generative objects carrying finite standard-$U$ suffix genealogy
+- **Proof architecture:** bottom-level dyadic generation $\to$ threefold identification/deformation $\to$ exact interface grammar $\to$ rooted generative coverage $\to$ project global normalization claim
 - **Project status:** PROVED / FROZEN within the author's project proof system
 - **External status:** independent review pending; community status of the classical Collatz conjecture remains open
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.22246883
@@ -104,7 +104,7 @@ This page indexes the archived mathematical papers associated with the public re
 **《加速考拉兹奇数系统的二幂底图、三倍折叠、入口迁移与全局完备性》**
 
 - **作者：** Xiangrui Wang
-- **核心对象：** \(N+1\) 二幂底图、\(3N+3=3(N+1)\) 三倍折叠、\(3N+1=3(N+1)-2\) 变形、\(G_m=(4^m-1)/3\) 归一入口、LIVE/SOURCE、有限逆词与根向缀链
+- **核心对象：** $N+1$ 二幂底图、$3N+3=3(N+1)$ 三倍折叠、$3N+1=3(N+1)-2$ 变形、$G_m=(4^m-1)/3$ 归一入口、LIVE/SOURCE、有限逆词与根向缀链
 - **项目状态：** PROVED / FROZEN（项目内部证明口径）
 - **外部状态：** 等待独立逐式复核；经典 Collatz 猜想在数学共同体中的状态仍为 OPEN
 - **Zenodo DOI：** https://doi.org/10.5281/zenodo.22182736
@@ -118,8 +118,8 @@ See the Layer V structural overview: [Dyadic Base Map, Threefold Folding, Rooted
 **Exact Valuation Geometry and Root-Anchored Certificates for the Accelerated Collatz Map I: Affine Height, Dyadic Normalization Ports, and Finite Inverse Words**
 
 - **Author:** Xiangrui Wang
-- **Scope:** finite valuation words, affine height geometry, partial dyadic tails, direct-to-root normalization ports, exact finite inverse words, \(2\)-adic branch separation, and root-anchored finite certificates
-- **Main finite identity:** \(2^{A_K}(n_K-n_0)=H_w(n_0)\), with \(P_w=2^{A_K}-3^K\) and \(H_w(n_0)=C_w-P_wn_0\)
+- **Scope:** finite valuation words, affine height geometry, partial dyadic tails, direct-to-root normalization ports, exact finite inverse words, $2$-adic branch separation, and root-anchored finite certificates
+- **Main finite identity:** $2^{A_K}(n_K-n_0)=H_w(n_0)$, with $P_w=2^{A_K}-3^K$ and $H_w(n_0)=C_w-P_wn_0$
 - **Paper status:** mathematics and formal-definition repair PASS; no global convergence theorem is proved anew in this paper
 - **Role in chronology:** finite exact ledger/certificate layer developed between the first Layer V architecture record and the latest rooted-generative complete-analysis formulation
 - **Community status:** classical Collatz conjecture remains OPEN
@@ -160,16 +160,16 @@ Xiangrui Wang is the sole author of these ten Zenodo preprints. The letters iden
 - **Author:** Xiangrui Wang
 - **Date:** September 22, 2026
 - **Research direction:** Twin Prime Research (**Spatial Law**)
-- **Core objects:** continuous shells \(I_N=(3^N,3^{N+1})\), predecessor odd-source projection, exact product landing and deduplication, six-window occupancy, permanent shell closure, finite-boundary adaptive extension
-- **Exact window identity:** \(T_N=C_N-Q_N=C_N-U_N+D_N\)
-- **Current universal proof obligation:** \(Q_N<C_N\)
+- **Core objects:** continuous shells $I_N=(3^N,3^{N+1})$, predecessor odd-source projection, exact product landing and deduplication, six-window occupancy, permanent shell closure, finite-boundary adaptive extension
+- **Exact window identity:** $T_N=C_N-Q_N=C_N-U_N+D_N$
+- **Current universal proof obligation:** $Q_N<C_N$
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.22888216
 - **GitHub research directory:** [`twin-prime/`](twin-prime/)
 - [Shell framework record](twin-prime/paper/#september-2026-shell-framework)
 
 ### Mathematical scope
 
-The paper proves the exact finite-shell projection and accounting framework and isolates the universal non-full-coverage inequality as the remaining load-bearing theorem. The shell sequence is not an arbitrary family of intervals: it is the continuous admissible chain \((3^N,3^{N+1})\), with predecessor sources bound to the left boundary.
+The paper proves the exact finite-shell projection and accounting framework and isolates the universal non-full-coverage inequality as the remaining load-bearing theorem. The shell sequence is not an arbitrary family of intervals: it is the continuous admissible chain $(3^N,3^{N+1})$, with predecessor sources bound to the left boundary.
 
 The exact structural results and finite verification records are not presented as a substitute for the unresolved universal inequality.
 

@@ -41,7 +41,7 @@ A 研究固定原点展开的继承关系，B 研究三倍壳中的交叉中心�
 
 当前研究主线已经压缩为：
 
-\[
+$$
 \boxed{
 \text{odd-composite source structure}
 \to
@@ -53,27 +53,27 @@ L_{TS}
 \to
 (C0,C1)
 }
-\]
+$$
 
 其中强精确定位算子
 
-\[
+$$
 L_{TS}(p,q)
-\]
+$$
 
 与两个核心候选定理绑定：
 
-\[
+$$
 \boxed{C0:\ L_{TS}(p,q)\ge2},
 \qquad
 \boxed{C1:\ L_{TS}(p,q)\ge q-p},
-\]
+$$
 
-定义域均为连续素数 \(5<p<q\)，且
+定义域均为连续素数 $5<p<q$，且
 
-\[
+$$
 C1\Rightarrow C0.
-\]
+$$
 
 项目内部已完成底层结构、定位算子、first-owner/overlap/CRT 工具和大量有限红队攻击；当前对外数学边界仍是：**C0/C1 的无限全称解析认证需要独立审核**。有限扫描无反例不能替代该全称证明。
 
@@ -96,9 +96,9 @@ C1\Rightarrow C0.
 
 固定轨道逐步写成
 
-\[
+$$
 G_a(k)=a(a+2k)=a^2+2ak.
-\]
+$$
 
 这一阶段建立了后续全部工作的底层语义：**source-resolved occupancy**。
 
@@ -106,9 +106,9 @@ G_a(k)=a(a+2k)=a^2+2ak.
 
 3 的倍数形成边界，内部候选位置为
 
-\[
+$$
 W_n=(6n-1,6n+1).
-\]
+$$
 
 窗口只有四个排他状态：
 
@@ -118,10 +118,10 @@ W_n=(6n-1,6n+1).
 
 ### 第一批红队修正
 
-100k 独立公式审核发现旧任务规格把普通窗口从 \(m\ge3\) 开始，遗漏 \((5,7)\)。修正为 \(m\ge1\) 后：
+100k 独立公式审核发现旧任务规格把普通窗口从 $m\ge3$ 开始，遗漏 $(5,7)$。修正为 $m\ge1$ 后：
 
-- \((5,7)\) 由普通 EE 机制生成；
-- \((3,5)\) 是唯一前置特殊对；
+- $(5,7)$ 由普通 EE 机制生成；
+- $(3,5)$ 是唯一前置特殊对；
 - 100000 内主体占位集合与独立奇合数集合完全一致；
 - 红队结论：主体 PASS，原任务边界规格 FAIL，边界修正 PASS。
 
@@ -142,37 +142,37 @@ W_n=(6n-1,6n+1).
 
 定义
 
-\[
+$$
 C=\{a(a+2k):a\ge3\text{ odd},\ k\ge0\}.
-\]
+$$
 
 得到
 
-\[
+$$
 n\notin C
 \iff
 n\text{ 为奇素数}.
-\]
+$$
 
 ### Prime-square activation
 
-定义首次新增集合 \(E_a\)。研究冻结出：
+定义首次新增集合 $E_a$。研究冻结出：
 
 - 奇合数基数层只重复更早来源；
-- 新素数 source \(p\) 的首次独立新增从 \(p^2\) 开始；
+- 新素数 source $p$ 的首次独立新增从 $p^2$ 开始；
 - 后续 source 只能新增或重合，不能回写已完成旧区。
 
 因此平方边界不是任意截断，而是新的独立 least-prime-factor source 的激活前沿。
 
 ### 有限认证与永久冻结
 
-对阶段边界 \(b\)，构造有限认证域 \(D_b\)。核心逻辑：
+对阶段边界 $b$，构造有限认证域 $D_b$。核心逻辑：
 
-\[
+$$
 D_3\subset D_5\subset D_7\subset\cdots,
 \qquad
 \bigcup_bD_b=\{\text{全部奇数 }\ge3\}.
-\]
+$$
 
 每个固定位置最终进入某个有限认证截面，之后状态永久冻结。
 
@@ -201,7 +201,7 @@ D_3\subset D_5\subset D_7\subset\cdots,
 
 研究进一步把完整来源拆成：
 
-\[
+$$
 \text{prime skeleton}
 +
 \text{power deepening}
@@ -209,25 +209,25 @@ D_3\subset D_5\subset D_7\subset\cdots,
 \text{composite embedding}
 +
 \text{multi-track intersections}.
-\]
+$$
 
-位置的 source multiplicity 被压缩成状态变量 \(m(x)\)，其中
+位置的 source multiplicity 被压缩成状态变量 $m(x)$，其中
 
-\[
+$$
 m(x)=0\iff x\text{ 为素数},
-\]
+$$
 
-而 \(m(x)\ge2\) 记录真实多主轨交集。
+而 $m(x)\ge2$ 记录真实多主轨交集。
 
 ### 3 边界吸收与 2p/4p 节奏
 
-对所有素数 \(p\ge5\)，轨道 \(G_p\) 在模 6 下是严格三周期。每三次 raw hit 中恰有一次落在 3 边界，被记为 **BOUNDARY_ABSORBED**，而不是内部孪生槽打断。
+对所有素数 $p\ge5$，轨道 $G_p$ 在模 6 下是严格三周期。每三次 raw hit 中恰有一次落在 3 边界，被记为 **BOUNDARY_ABSORBED**，而不是内部孪生槽打断。
 
 删除边界 hit 后，内部打断距离固定交替为
 
-\[
+$$
 2p, 4p.
-\]
+$$
 
 独立 Codex 复核冻结了：
 
@@ -286,69 +286,69 @@ m(x)=0\iff x\text{ 为素数},
 
 定义
 
-\[
+$$
 I_m=\{x:5m<x<7m, x\equiv\pm1\pmod6\}.
-\]
+$$
 
 引入精确账本：
 
-- \(B\)：完整孪生候选槽；
-- \(H\)：raw source hits；
-- \(F\)：不同被占整数位置；
-- \(X=H-F\)：整数级多轨重叠损耗；
-- \(Y\)：同一孪生槽双端同时被占造成的槽级冗余；
-- \(Z\)：边缘无效占位；
-- \(W=X+Y+Z\)：总覆盖损耗；
-- \(K\)：被真正杀死的不同完整槽；
-- \(T=B-K\)：剩余孪生槽。
+- $B$：完整孪生候选槽；
+- $H$：raw source hits；
+- $F$：不同被占整数位置；
+- $X=H-F$：整数级多轨重叠损耗；
+- $Y$：同一孪生槽双端同时被占造成的槽级冗余；
+- $Z$：边缘无效占位；
+- $W=X+Y+Z$：总覆盖损耗；
+- $K$：被真正杀死的不同完整槽；
+- $T=B-K$：剩余孪生槽。
 
 得到精确恒等式
 
-\[
+$$
 \boxed{T=B-H+X+Y+Z=B-H+W}.
-\]
+$$
 
 ### 三个关键硬反例关闭错误路线
 
 走廊审核给出：
 
-- \(m=13\)：\(H=B\) 但 \(T=1\)；
-- \(m=23\)：\(F=B\) 但 \(T=2\)；
-- \(m=49\)：\(F>B\) 但 \(T=3\)。
+- $m=13$：$H=B$ 但 $T=1$；
+- $m=23$：$F=B$ 但 $T=2$；
+- $m=49$：$F>B$ 但 $T=3$。
 
 因此关闭：
 
-\[
+$$
 H=B\not\Rightarrow T=0,
 \qquad
 F=B\not\Rightarrow T=0,
 \qquad
 F>B\not\Rightarrow T=0.
-\]
+$$
 
 真正的完全覆盖条件只有
 
-\[
+$$
 K=B
 \iff
 T=0.
-\]
+$$
 
 ### Final Bridge
 
 最终桥被压缩为
 
-\[
+$$
 \boxed{W(m)\ge H(m)-B(m)+1},
-\]
+$$
 
 等价于
 
-\[
+$$
 \boxed{T(m)\ge1}.
-\]
+$$
 
-有限全量扫描到 \(m\le9,999,997\) 共 3,333,332 个合法走廊，没有发现 \(T=0\)，但冻结状态仍是：
+有限全量扫描到 $m\le9,999,997$ 共 3,333,332 个合法走廊，没有发现 $T=0$，但冻结状态仍是：
 
 - STRUCTURAL-IDENTITIES = PASS
 - FINITE-T-ZERO-SEARCH = NO COUNTEREXAMPLE
@@ -368,12 +368,12 @@ T=0.
 研究把每个 prime source 对窗口编号的两个禁止余数类组合成 paired wheel，并冻结：
 
 - paired forbidden residues；
-- 周期 \(Q_q\)；
+- 周期 $Q_q$；
 - survivor 精确计数；
 - twin-slot survivor 等价；
 - phase-local twin criterion；
 - wheel lift recursion；
-- 多 prime intersection 的 \(2^t\) 个 CRT residue classes；
+- 多 prime intersection 的 $2^t$ 个 CRT residue classes；
 - overlap inclusion-exclusion。
 
 ### CRT No-Go
@@ -403,7 +403,7 @@ CRT No-Go 不处理随尺度增长的全带约束或真正非局部不变量。
 
 ---
 
-# VII. 第七阶段：强精确定位算子 \(L_{TS}\) 与 C0/C1
+# VII. 第七阶段：强精确定位算子 $L_{TS}$ 与 C0/C1
 
 **时间：2026-09-19**  
 **核心源文件：**
@@ -414,30 +414,30 @@ CRT No-Go 不处理随尺度增长的全带约束或真正非局部不变量。
 
 ### 从“至少一个走廊 survivor”升级到“prime-square 精确计数”
 
-对连续素数 \(5\le p<q\)，定义完整窗口集合 \(\mathcal W(p,q)\)，并定义 single-window exact indicator \(\Theta(n)\)。
+对连续素数 $5\le p<q$，定义完整窗口集合 $\mathcal W(p,q)$，并定义 single-window exact indicator $\Theta(n)$。
 
 强定位算子：
 
-\[
+$$
 \boxed{
 L_{TS}(p,q)=
 \sum_{n\in\mathcal W(p,q)}\Theta(n)
 }
-\]
+$$
 
-被证明精确等于开区间 \((p^2,q^2)\) 中实际孪生素数对数量。
+被证明精确等于开区间 $(p^2,q^2)$ 中实际孪生素数对数量。
 
 ### C0 / C1
 
 v1.0 形成：
 
-\[
+$$
 C0:\quad L_{TS}(p,q)\ge2,
-\]
+$$
 
-\[
+$$
 C1:\quad L_{TS}(p,q)\ge q-p.
-\]
+$$
 
 两者共享同一连续素数定义域、同一强定位算子和同一反例接口。
 
@@ -449,7 +449,7 @@ v1.3 吸收并强化：
 - activation-band first-owned product structure；
 - endpoint overlap / window overlap 分离；
 - exact CRT floor-sum locator；
-- \(J_2,D_2\) cyclic survivor thresholds；
+- $J_2,D_2$ cyclic survivor thresholds；
 - 可复现整数回归包。
 
 但 v1.3 的写作层级把 C0 提升为主 candidate theorem，而把 C1 降成 strengthened conjecture。后续 v2.0 已修复这一架构问题。
@@ -466,9 +466,9 @@ v1.3 吸收并强化：
 
 v2.0 的核心修复是
 
-\[
+$$
 \boxed{L_{TS}+C0+C1}
-\]
+$$
 
 三者恢复为同一核心承重模块。
 
@@ -479,7 +479,7 @@ v2.0 的核心修复是
 3. prime-square activation；
 4. completed-prefix invariance；
 5. consecutive-prime-square finite source completeness；
-6. exact band locator \(L_{TS}\)；
+6. exact band locator $L_{TS}$；
 7. first-owner identity；
 8. endpoint-to-window overlap accounting；
 9. CRT floor-sum locator；
@@ -487,41 +487,41 @@ v2.0 的核心修复是
 
 ### 两个核心候选定理
 
-\[
+$$
 C0:\quad L_{TS}(p,q)\ge2,
-\]
+$$
 
-\[
+$$
 C1:\quad L_{TS}(p,q)\ge q-p.
-\]
+$$
 
 由 first-owner identity
 
-\[
+$$
 L_{TS}=G-F
-\]
+$$
 
 得到绑定覆盖形式：
 
-\[
+$$
 C0\iff F\le G-2,
-\]
+$$
 
-\[
+$$
 C1\iff F\le G-(q-p).
-\]
+$$
 
 ### 当前逻辑关系
 
-\[
+$$
 C1\Rightarrow C0,
-\]
+$$
 
 而一旦 C0 获得完整解析认证，
 
-\[
+$$
 C0\Rightarrow\text{infinitely many twin primes}.
-\]
+$$
 
 ---
 
@@ -532,49 +532,49 @@ C0\Rightarrow\text{infinitely many twin primes}.
 
 这一阶段把孪生素数研究从 prime-square exact locator 进一步压缩为连续三幂壳上的全局空间生成问题：
 
-\[
+$$
 I_N=(3^N,3^{N+1}),\qquad N\ge2.
-\]
+$$
 
 前置来源不再预筛为素数，而是保留全部前置奇数
 
-\[
+$$
 O_N=\{a:3\le a<3^N,\ a\text{ odd}\}.
-\]
+$$
 
 所有当前层奇合数都由前置来源的真实乘积投影产生；实际落点完成去重后，再进行 prime/composite/twin-prime 分类。完整六窗口容量为
 
-\[
+$$
 C_N=3^{N-1},
-\]
+$$
 
 且精确窗口账本为
 
-\[
+$$
 \boxed{T_N=C_N-Q_N=C_N-U_N+D_N}.
-\]
+$$
 
 归一化投影条件
 
-\[
+$$
 1<\frac{a}{3^N}b<3
-\]
+$$
 
 在所有层使用同一形式；同时
 
-\[
+$$
 a\ge3^N,\ b\ge3
 \Rightarrow
 ab\ge3^{N+1},
-\]
+$$
 
 因此未来来源不能回填已经完成的当前壳，形成永久冻结。
 
 当前最终承重墙被压缩为
 
-\[
+$$
 \boxed{Q_N<C_N}.
-\]
+$$
 
 它等价于当前层至少保留一个永久双空窗口。有限计算、投影完备、永久封闭与自适应扩展均与这一全称非满覆盖定理保持逻辑分离。
 
@@ -588,13 +588,13 @@ ab\ge3^{N+1},
 
 ## A. 当前主线继续使用
 
-- \(G_a=a^2+2ak\) source-resolved occupancy；
+- $G_a=a^2+2ak$ source-resolved occupancy；
 - 3 边界 / 5 首个普通内部 source；
 - 3–5–7 唯一起始重叠；
 - prime-square activation；
 - finite certification / frozen prefix；
 - multitrack intersection provenance；
-- exact \(L_{TS}\)；
+- exact $L_{TS}$；
 - first-owner / overlap correction；
 - CRT floor-sum；
 - C0 / C1。
@@ -602,18 +602,18 @@ ab\ge3^{N+1},
 ## B. 已被吸收到主线的工具支线
 
 - 2p/4p internal blocking rhythm；
-- 5–7 corridor ledger \(H,F,X,Y,Z,W,K,T\)；
+- 5–7 corridor ledger $H,F,X,Y,Z,W,K,T$；
 - Paired-Wheel；
-- cyclic \(J_2,D_2\)；
+- cyclic $J_2,D_2$；
 - activation-band owner product theorem。
 
 这些工具仍有解释和审核价值，但不再单独承担最终全局结论。
 
 ## C. 已被硬反例关闭的推理
 
-- \(H=B\Rightarrow T=0\)；
-- \(F=B\Rightarrow T=0\)；
-- \(F>B\Rightarrow T=0\)；
+- $H=B\Rightarrow T=0$；
+- $F=B\Rightarrow T=0$；
+- $F>B\Rightarrow T=0$；
 - 固定有限 entering-window UNSAT；
 - 把所有 EE 归因于“交集重叠”；
 - 把认证域无界直接等同于孪生输出无界。
@@ -621,7 +621,7 @@ ab\ge3^{N+1},
 ## D. 历史 OPEN-BRIDGE，现由更强表述替代
 
 - FG-EE Continuation；
-- 5–7 走廊 \(W\ge H-B+1\)。
+- 5–7 走廊 $W\ge H-B+1$。
 
 它们在历史上精确隔离了“为什么有限认证仍不自动推出无限输出”的缺口。当前主论文用更强、直接绑定真实 twin count 的 C0/C1 表述替代其最终承重角色。
 
@@ -631,17 +631,17 @@ ab\ge3^{N+1},
 
 项目一直维持同一纪律：
 
-\[
+$$
 \boxed{\text{FINITE AUDIT}\ne\text{UNIVERSAL PROOF}}
-\]
+$$
 
 主要历史节点：
 
 - 100k 独立公式/试除双链审核；
-- 3 边界与 2p/4p 到 \(10^6/10^7\) 的结构审计；
+- 3 边界与 2p/4p 到 $10^6/10^7$ 的结构审计；
 - 5–7 走廊 3,333,332 个合法输入全量搜索；
 - 276–285 位 first-EE 内部验证任务规范；
-- v1.0 报告的连续 \(p<5\times10^6\) 与高尺度 exact stress；
+- v1.0 报告的连续 $p<5\times10^6$ 与高尺度 exact stress；
 - v1.3 随稿可复现的 1,226 个正式 prime-square bands 回归。
 
 不同证据包的“可复现随稿证据”和“源文件报告/内部压力测试”不得混为一个证据等级。
@@ -652,18 +652,18 @@ ab\ge3^{N+1},
 
 当前最短研究路线不是继续扩大无反例扫描，而是审核两个全称 bandwise lower bounds：
 
-\[
+$$
 \boxed{C0:\ L_{TS}(p,q)\ge2},
-\]
+$$
 
-\[
+$$
 \boxed{C1:\ L_{TS}(p,q)\ge q-p}.
-\]
+$$
 
 硬反例格式：
 
-- C0：存在连续素数 \(5<p<q\) 使 \(L_{TS}(p,q)<2\)；
-- C1：存在连续素数 \(5<p<q\) 使 \(L_{TS}(p,q)<q-p\)。
+- C0：存在连续素数 $5<p<q$ 使 $L_{TS}(p,q)<2$；
+- C1：存在连续素数 $5<p<q$ 使 $L_{TS}(p,q)<q-p$。
 
 证明缺口与定理反例严格分开：
 
@@ -674,7 +674,7 @@ ab\ge3^{N+1},
 
 # XIII. 一句话压缩
 
-\[
+$$
 \boxed{
 \text{底层奇合数来源}
 \to
@@ -688,7 +688,7 @@ ab\ge3^{N+1},
 \to
 \text{C0/C1 核心认证}
 }
-\]
+$$
 
 这条路线保留了早期研究的全部承重来源，同时把已经被反例关闭的局部推理与当前真正需要审核的全称命题分离开来。
 

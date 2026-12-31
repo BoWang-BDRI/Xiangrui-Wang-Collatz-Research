@@ -2,7 +2,7 @@
 
 ## Phase I — Local theorem freeze — COMPLETE
 
-- W-MPOCCT on the fixed-multiplier \(\mu=3\), \(+1/+3\) selector system.
+- W-MPOCCT on the fixed-multiplier $\mu=3$, $+1/+3$ selector system.
 - Local control-option completeness.
 - RESET / ESCAPE controlled policies.
 
@@ -16,15 +16,15 @@ Archived paper: https://doi.org/10.5281/zenodo.22096604
 
 For
 
-\[
+$$
 V_{\mu,c}(n)=\operatorname{oddpart}(\mu n+c),\qquad (\mu,c)\in\{1,3\}^2,
-\]
+$$
 
 the following are complete:
 
-- global reset to \(1\);
+- global reset to $1$;
 - five-case smaller-target-source lemma;
-- strong-induction generation \(1\leadsto N\);
+- strong-induction generation $1\leadsto N$;
 - global strong connectivity;
 - universal target simple-cycle embedding;
 - global escape control.
@@ -42,7 +42,7 @@ Archived papers:
 
 - sign-reflection conjugacy;
 - negative odd global control;
-- explicit \(1\leftrightarrow-1\) bridges;
+- explicit $1\leftrightarrow-1$ bridges;
 - signed odd global strong connectivity;
 - signed cycle embedding;
 - escape to both signs of infinity.
@@ -56,8 +56,8 @@ SIGN_MIRROR != TIME_REVERSAL
 
 Expose the microdynamics:
 
-- nonzero odd states: controlled affine transition \(n\mapsto\mu n+c\);
-- nonzero even states: forced halving \(n\mapsto n/2\);
+- nonzero odd states: controlled affine transition $n\mapsto\mu n+c$;
+- nonzero even states: forced halving $n\mapsto n/2$;
 - zero: valid terminal target only, with no outgoing transition.
 
 Complete results:
@@ -65,7 +65,7 @@ Complete results:
 - micro/macro equivalence;
 - exact even targeting;
 - exact dyadic-position targeting;
-- global strong connectivity on \(\mathbb Z\setminus\{0\}\);
+- global strong connectivity on $\mathbb Z\setminus\{0\}$;
 - all-integer exact targetability from every nonzero source;
 - universal nonzero-integer cycle embedding;
 - escape to both signs of infinity.
@@ -85,33 +85,33 @@ Archived papers:
 
 The passive standard map is
 
-\[
+$$
 U(n)=\operatorname{oddpart}(3n+1).
-\]
+$$
 
 The project proof architecture is built from the following bottom-up chain:
 
 1. complete dyadic base map
-   \[
+   $$
    A(n)=\operatorname{oddpart}(n+1),
    \qquad
    n=2^aq-1;
-   \]
+   $$
 2. exact standard inverse grammar
-   \[
+   $$
    U(p)=q\iff3p+1=2^bq;
-   \]
+   $$
 3. LIVE / SOURCE interface exhaustion;
 4. complete direct-root entrance family
-   \[
+   $$
    G_m=\frac{4^m-1}{3};
-   \]
+   $$
 5. threefold folding and power-depth deformation
-   \[
+   $$
    U(P_a(q))=P_{a-1}(3q),
    \qquad
    U^a(P_a(q))=\operatorname{oddpart}(3^aq-1);
-   \]
+   $$
 6. finite exact inverse words;
 7. merge-suffix inheritance;
 8. rooted-suffix closure under all power lifts;
@@ -136,34 +136,34 @@ This phase preserves research-history continuity by separating finite geometric 
 
 Core exact ledger:
 
-\[
+$$
 2^{A_K}n_K=3^Kn_0+C_w.
-\]
+$$
 
 Two different walls are tracked:
 
-\[
+$$
 P_w=2^{A_K}-3^K
-\]
+$$
 
 and
 
-\[
+$$
 H_w(n_0)=C_w-P_wn_0,
-\]
+$$
 
 with
 
-\[
+$$
 2^{A_K}(n_K-n_0)=H_w(n_0).
-\]
+$$
 
 Active tasks:
 
-- partial dyadic-tail geometry \((P^\partial,H^\partial)\);
+- partial dyadic-tail geometry $(P^\partial,H^\partial)$;
 - root-anchored exact certificate formalism;
 - port-resolved finite inverse genealogy;
-- exact \(2\)-adic branch-separation laws;
+- exact $2$-adic branch-separation laws;
 - compact MergeDAG organization;
 - structural translation and classification of finite paradoxical/stopping-window catalogs.
 

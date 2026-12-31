@@ -6,12 +6,12 @@
 
 | Result | Status | Boundary |
 |---|---|---|
-| W-MPOCCT | PROVED / FROZEN | Fixed multiplier \(\mu=3\); local control-option completeness |
+| W-MPOCCT | PROVED / FROZEN | Fixed multiplier $\mu=3$; local control-option completeness |
 | Dyadic threshold | PROVED / FROZEN | Exact inequalities |
 | +1/+3 valuation complementarity | PROVED / FROZEN | Every positive odd input |
 | Positive-odd image partition by mod 3 | PROVED / FROZEN | Exact image statement |
-| Local UP/FOLD polarity | PROVED / FROZEN | Positive odd \(n>3\) |
-| RESET / ESCAPE in fixed-\(\mu=3\) mixed system | PROVED / FROZEN | Controlled policies |
+| Local UP/FOLD polarity | PROVED / FROZEN | Positive odd $n>3$ |
+| RESET / ESCAPE in fixed-$\mu=3$ mixed system | PROVED / FROZEN | Controlled policies |
 
 Archived Layer I paper: https://doi.org/10.5281/zenodo.22096604
 
@@ -19,19 +19,19 @@ Archived Layer I paper: https://doi.org/10.5281/zenodo.22096604
 
 For
 
-\[
+$$
 V_{\mu,c}(n)=\operatorname{oddpart}(\mu n+c),\qquad (\mu,c)\in\{1,3\}^2,
-\]
+$$
 
 the following are frozen:
 
 | Result | Status |
 |---|---|
 | Exact closure on positive odd states | PROVED / FROZEN |
-| Global reset to \(1\) via \((1,1)\) | PROVED / FROZEN |
+| Global reset to $1$ via $(1,1)$ | PROVED / FROZEN |
 | Five-case target-source lemma | PROVED / FROZEN |
-| Uniform source bound \(p<8N/9\) | PROVED / FROZEN |
-| Global generation \(1\leadsto N\) | PROVED / FROZEN |
+| Uniform source bound $p<8N/9$ | PROVED / FROZEN |
+| Global generation $1\leadsto N$ | PROVED / FROZEN |
 | Global strong connectivity | PROVED / FROZEN |
 | Universal target simple-cycle embedding | PROVED / FROZEN |
 | Global escape control | PROVED / FROZEN |
@@ -45,9 +45,9 @@ Archived Layer II papers:
 
 On nonzero odd states, allow
 
-\[
+$$
 \mu\in\{1,3\},\qquad c\in\{-3,-1,1,3\}.
-\]
+$$
 
 Frozen results:
 
@@ -67,20 +67,20 @@ SIGN_MIRROR != TIME_REVERSAL
 
 Active control domain:
 
-\[
+$$
 \mathcal D_{\mathrm{active}}=\mathbb Z\setminus\{0\}.
-\]
+$$
 
 Target domain:
 
-\[
+$$
 \mathcal T=\mathbb Z.
-\]
+$$
 
 Rules:
 
-- nonzero odd states: controlled affine step \(n\mapsto\mu n+c\), with \(\mu\in\{1,3\}\), \(c\in\{-3,-1,1,3\}\);
-- nonzero even states: forced halving \(n\mapsto n/2\);
+- nonzero odd states: controlled affine step $n\mapsto\mu n+c$, with $\mu\in\{1,3\}$, $c\in\{-3,-1,1,3\}$;
+- nonzero even states: forced halving $n\mapsto n/2$;
 - zero: valid terminal target, not an active state, and no transition is defined from zero.
 
 | Result | Status |
@@ -92,7 +92,7 @@ Rules:
 | Nonzero-integer global strong connectivity | PROVED / FROZEN |
 | Nonzero-integer global exact control | PROVED / FROZEN |
 | Universal nonzero-integer cycle embedding | PROVED / FROZEN |
-| Escape to \(+\infty\) and \(-\infty\) | PROVED / FROZEN |
+| Escape to $+\infty$ and $-\infty$ | PROVED / FROZEN |
 | All-integer exact targetability from nonzero source | PROVED / FROZEN |
 
 Archived W-NIGECT papers:
@@ -104,50 +104,50 @@ Archived W-NIGECT papers:
 
 Define
 
-\[
+$$
 A(n)=\operatorname{oddpart}(n+1),
 \qquad
 U(n)=\operatorname{oddpart}(3n+1).
-\]
+$$
 
 The current Layer V project proof architecture freezes the following symbolic components:
 
 | Result | Project status |
 |---|---|
-| Complete dyadic base tree \(n=2^aq-1\) | PROVED / FROZEN |
-| Exact accelerated edge grammar \(U(p)=q\iff3p+1=2^bq\) | PROVED / FROZEN |
+| Complete dyadic base tree $n=2^aq-1$ | PROVED / FROZEN |
+| Exact accelerated edge grammar $U(p)=q\iff3p+1=2^bq$ | PROVED / FROZEN |
 | LIVE / SOURCE odd-interface exhaustion | PROVED / FROZEN |
-| Complete direct-root family \(G_m=(4^m-1)/3\) | PROVED / FROZEN |
-| \(\nu_3(G_m)=\nu_3(m)\) and ROOT/LIVE/SOURCE entrance trichotomy | PROVED / FROZEN |
+| Complete direct-root family $G_m=(4^m-1)/3$ | PROVED / FROZEN |
+| $\nu_3(G_m)=\nu_3(m)$ and ROOT/LIVE/SOURCE entrance trichotomy | PROVED / FROZEN |
 | Threefold folding / power-depth deformation | PROVED / FROZEN |
 | Finite exact inverse-word grammar | PROVED / FROZEN |
 | Merge suffix inheritance | PROVED / FROZEN |
-| Rooted generative object formulation: integer state + inherited finite standard-\(U\) suffix genealogy | PROVED / FROZEN — project formulation |
+| Rooted generative object formulation: integer state + inherited finite standard-$U$ suffix genealogy | PROVED / FROZEN — project formulation |
 | Rooted suffix closure under power lifts | PROVED / FROZEN — project theorem |
 | Rooted generative totality | PROVED / FROZEN — project theorem |
 | Standard positive-integer Collatz conclusion | PROVED / FROZEN — project claim; external review pending |
 
 The decisive coordinates include
 
-\[
+$$
 P_a(q)=2^aq-1,
-\]
+$$
 
-\[
+$$
 U(P_a(q))=P_{a-1}(3q)\quad(a\ge2),
-\]
+$$
 
 and
 
-\[
+$$
 U^a(P_a(q))=\operatorname{oddpart}(3^aq-1).
-\]
+$$
 
 All direct-to-root odd states are
 
-\[
+$$
 G_m=\frac{4^m-1}{3}.
-\]
+$$
 
 The current proof object is not an isolated integer with a free residual variable. Each generated state is bound to its finite rooted genealogy; affine corrections and residuals are treated as derived ledgers of a finite chain rather than independent dynamical degrees of freedom.
 
@@ -186,13 +186,13 @@ Exact finite structures include:
 
 | Result / object | Status |
 |---|---|
-| Affine ledger \(2^{A_K}n_K=3^Kn_0+C_w\) | PROVED |
-| Multiplicative coefficient gap \(P_w=2^{A_K}-3^K\) | PROVED |
-| Actual height margin \(H_w=C_w-P_wn_0\) | PROVED |
-| Exact identity \(2^{A_K}(n_K-n_0)=H_w\) | PROVED |
-| Partial-tail \(P^\partial,H^\partial\) criterion | PROVED |
+| Affine ledger $2^{A_K}n_K=3^Kn_0+C_w$ | PROVED |
+| Multiplicative coefficient gap $P_w=2^{A_K}-3^K$ | PROVED |
+| Actual height margin $H_w=C_w-P_wn_0$ | PROVED |
+| Exact identity $2^{A_K}(n_K-n_0)=H_w$ | PROVED |
+| Partial-tail $P^\partial,H^\partial$ criterion | PROVED |
 | Valuation-word / binary-word encoding | PROVED |
-| First-discrepancy \(2\)-adic separation | PROVED |
+| First-discrepancy $2$-adic separation | PROVED |
 | Root-anchored finite exact certificate | DEFINED / structurally valid |
 
 ## Research chronology relevant to the current Layer V proof

@@ -3,12 +3,12 @@
 This incremental experiment studies what local control options are removed when
 the four-mode positive-odd system
 
-\[
+$$
 V_{\mu,c}(n)=\operatorname{oddpart}(\mu n+c),
 \qquad (\mu,c)\in\{1,3\}^2
-\]
+$$
 
-is frozen to the passive accelerated Collatz branch \((\mu,c)=(3,1)\).
+is frozen to the passive accelerated Collatz branch $(\mu,c)=(3,1)$.
 
 It does not test or claim global Collatz convergence. Logarithmic deficits are
 counterfactual local diagnostics, not distances between two realized orbits.
